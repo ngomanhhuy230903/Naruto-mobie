@@ -18,12 +18,12 @@
 .navlinks{display:flex;align-items:center;gap:28px;color:#d3d1d0;font-size:13px;font-weight:700}.navlinks a:hover{color:var(--gold)}.nav-cta{padding:10px 17px;border-radius:5px;background:var(--orange);color:#17110d;font-weight:900}
 .menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:7px;padding:8px 11px}
 .hero{position:relative;min-height:720px;display:flex;align-items:center;overflow:hidden;background:#0e0f14}
-.hero-bg{position:absolute;inset:0;background-image:linear-gradient(105deg,#0b0c11 0%,#0b0c11f5 32%,#0b0c11c8 52%,#0b0c1180 70%,#0b0c1140 100%),linear-gradient(0deg,#0c0d12 0%,transparent 42%),url("art/hero-bg.jpg");background-size:cover;background-position:center 38%}
-.hero-art{position:absolute;right:0;bottom:0;top:auto;height:min(560px,78%);width:min(48%,620px);display:flex;align-items:flex-end;justify-content:flex-end;gap:0;pointer-events:none;z-index:2;padding-right:max(8px,calc((100vw - 1200px)/2))}
-.hero-art img{height:100%;width:auto;max-width:none;object-fit:contain;object-position:bottom;filter:drop-shadow(0 10px 24px #000b);user-select:none}
-.hero-art .a1{height:100%;margin-right:-48px;z-index:3}
-.hero-art .a2{height:94%;margin-right:-42px;z-index:2}
-.hero-art .a3{height:86%;z-index:1}
+.hero-bg{position:absolute;inset:0;background-image:linear-gradient(100deg,#0b0c11 0%,#0b0c11fa 38%,#0b0c11d0 55%,#0b0c1188 72%,#0b0c1140 100%),linear-gradient(0deg,#0c0d12 0%,transparent 40%),url("art/hero-bg.jpg");background-size:cover;background-position:center 38%}
+.hero-art{position:absolute;right:0;bottom:0;height:min(480px,70%);width:min(42%,560px);display:flex;align-items:flex-end;justify-content:flex-end;pointer-events:none;z-index:2;padding-right:max(4px,calc((100vw - 1200px)/2 + 4px))}
+.hero-art img{height:100%;width:auto;max-width:none;object-fit:contain;object-position:bottom right;filter:drop-shadow(0 8px 20px #000a);user-select:none}
+.hero-art .a1{height:100%;margin-right:-32px;z-index:3}
+.hero-art .a2{height:96%;margin-right:-28px;z-index:2}
+.hero-art .a3{height:92%;z-index:1}
 
 
 
@@ -31,10 +31,10 @@
 
 
 @media(max-width:1000px){}
-@media(max-width:700px){.hero-content{max-width:100%}}
+
 @media(max-width:480px){}
 .hero:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 76% 48%,#ff8a1a25,transparent 35%),linear-gradient(115deg,transparent 62%,#ff7a1a0b 62.2%,transparent 63%)}
-.hero-content{position:relative;z-index:3;padding:96px 0 110px;max-width:520px}
+.hero-content{position:relative;z-index:3;padding:96px 0 110px;max-width:500px}
 .eyebrow{display:flex;align-items:center;gap:12px;color:var(--gold);font-size:11px;font-weight:900;letter-spacing:.24em;text-transform:uppercase}.eyebrow:before{content:"";width:38px;height:2px;background:var(--orange)}
 h1,h2,h3,.display{font-family:"Barlow Condensed",Impact,sans-serif;text-transform:uppercase}
 h1{font-size:clamp(66px,9vw,116px);line-height:.82;letter-spacing:-.025em;margin:22px 0 18px;text-shadow:0 5px 28px #000}h1 span{display:block;color:var(--orange);text-shadow:0 4px 24px #ff6b1b45}
@@ -49,7 +49,7 @@ h1{font-size:clamp(66px,9vw,116px);line-height:.82;letter-spacing:-.025em;margin
 .gift{padding:64px 0;background:#171920}.gift-box{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:32px 38px;border:1px solid #ff9a3a4a;border-radius:9px;background:linear-gradient(105deg,#2a1b1b,#171920 70%)}.gift-box h2{font-size:38px;margin:0 0 4px}.gift-box p{margin:0;color:var(--muted);font-size:13px}
 footer{padding:32px 0;background:#090a0e;border-top:1px solid var(--line);color:#aaa}.footer-row{display:flex;justify-content:space-between;gap:24px;align-items:center}.footer-brand{font:900 22px "Barlow Condensed";color:#fff}.footer-brand span{color:var(--orange)}footer small{font-size:10px;max-width:650px;display:block;margin-top:8px;color:#777}
 @media(max-width:1100px){.download-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:800px){.navlinks{gap:15px}.navlinks a:not(.nav-cta){display:none}.menu{display:block}.hero{min-height:630px}.hero-bg{background-position:65% center;background-image:linear-gradient(90deg,#0b0c11f5,#0b0c11d0 50%,#0b0c1190),linear-gradient(0deg,#0c0d12 0%,transparent 48%),url("art/hero-bg.jpg")}.hero-art{width:min(55%,420px);height:min(380px,55%)}.hero-art .a3{display:none}.hero-content{padding:95px 0}.world-grid{grid-template-columns:1fr;gap:28px}.world-art{order:2}.world-art img{max-height:500px}.feature-grid{grid-template-columns:1fr}.download-grid{grid-template-columns:1fr}.download-card{min-height:220px}.section{padding:65px 0}.gift-box{align-items:flex-start;flex-direction:column}.stats-row{grid-template-columns:1fr}.stat{border-right:0;border-bottom:1px solid var(--line);padding:14px 18px}.stat:last-child{border:0}.footer-row{align-items:flex-start;flex-direction:column}}
+@media(max-width:800px){.navlinks{gap:15px}.navlinks a:not(.nav-cta){display:none}.menu{display:block}.hero{min-height:630px}.hero-bg{background-position:65% center;background-image:linear-gradient(90deg,#0b0c11f5,#0b0c11d0 50%,#0b0c1190),linear-gradient(0deg,#0c0d12 0%,transparent 48%),url("art/hero-bg.jpg")}.hero-art{width:min(48%,360px);height:min(320px,48%)}.hero-art .a3{display:none}.hero-content{padding:95px 0}.world-grid{grid-template-columns:1fr;gap:28px}.world-art{order:2}.world-art img{max-height:500px}.feature-grid{grid-template-columns:1fr}.download-grid{grid-template-columns:1fr}.download-card{min-height:220px}.section{padding:65px 0}.gift-box{align-items:flex-start;flex-direction:column}.stats-row{grid-template-columns:1fr}.stat{border-right:0;border-bottom:1px solid var(--line);padding:14px 18px}.stat:last-child{border:0}.footer-row{align-items:flex-start;flex-direction:column}}
 @media(max-width:460px){.wrap{width:min(var(--max),calc(100% - 30px))}.brand{font-size:21px}.brand img{width:36px;height:36px}h1{font-size:62px}.hero{min-height:590px}.hero-content{padding:78px 0}.btn{width:100%}.actions{gap:9px}.section-title{font-size:42px}.gift-box{padding:25px}}
 </style>
 </head>
@@ -64,9 +64,9 @@ footer{padding:32px 0;background:#090a0e;border-top:1px solid var(--line);color:
 <section class="hero">
 <div class="hero-bg"></div>
 <div class="hero-art" aria-hidden="true">
-<img class="a1" src="art/naruto-clean.png" alt="">
+<img class="a1" src="art/naruto_stand_crop.png" alt="">
 <img class="a2" src="art/sasuke-clean.png" alt="">
-<img class="a3" src="art/naruto_stand_crop.png" alt="">
+<img class="a3" src="art/sakura-clean.png" alt="">
 </div>
 <div class="wrap"><div class="hero-content">
 <div class="eyebrow">A new shinobi legend begins</div>
