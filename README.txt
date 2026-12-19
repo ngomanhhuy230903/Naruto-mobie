@@ -9,10 +9,11 @@ Các link đã được gắn:
 - Web game: https://narutomobie.shares.zrok.io/play
 - Android APK: https://gofile.io/d/2bVipv7Z
 - PC: https://gofile.io/d/TlExzhMw
+- iOS IPA: https://gofile.io/d/mRQTLyt6
 - Giftcode: /giftcode/
 
 Lưu ý:
 - Ảnh nền hero và nhân vật chibi đã được lưu local trong thư mục art/ (hero-bg.jpg + các file *-chibi*.png).
 - Hình ảnh Naruto / chibi thuộc quyền sở hữu của các chủ sở hữu bản quyền tương ứng. Chỉ dùng cho mục đích demo/cá nhân; kiểm tra quyền sử dụng trước khi phát hành/kinh doanh.
 - Giftcode WELCOME-S1-DEMO là mã minh họa có sẵn từ source cũ, chưa xác nhận hoạt động.
-- Trang chỉ cung cấp Android, PC và Web vì hiện chưa có link iOS.
+- Trang hỗ trợ Android, iOS (IPA), PC và Web.

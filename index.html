@@ -17,19 +17,24 @@
 .nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{display:flex;align-items:center;gap:12px;font:900 25px/1 "Barlow Condensed",sans-serif;letter-spacing:.04em}.brand img{width:43px;height:43px}.brand em{font-style:normal;color:var(--orange)}
 .navlinks{display:flex;align-items:center;gap:28px;color:#d3d1d0;font-size:13px;font-weight:700}.navlinks a:hover{color:var(--gold)}.nav-cta{padding:10px 17px;border-radius:5px;background:var(--orange);color:#17110d;font-weight:900}
 .menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:7px;padding:8px 11px}
-.hero{position:relative;min-height:720px;display:flex;align-items:center;overflow:hidden;background:#17141a}
-.hero-bg{position:absolute;inset:0;background-image:linear-gradient(105deg,#0b0c11 0%,#0b0c11f0 28%,#0b0c11b0 52%,#0b0c1160 75%,transparent 100%),linear-gradient(0deg,#0c0d12 0%,transparent 42%),url("art/hero-bg.jpg");background-size:cover;background-position:center 40%;transform:scale(1.02)}
-.hero-chibis{position:absolute;right:0;bottom:0;z-index:2;display:flex;align-items:flex-end;justify-content:flex-end;pointer-events:none;height:min(460px,58vw);padding-right:max(8px,calc((100vw - 1200px)/2 + 8px));gap:0}
-.hero-chibis img{height:100%;width:auto;object-fit:contain;filter:drop-shadow(0 10px 24px #000c);transform-origin:bottom center}
-.hero-chibis .c1{height:95%;margin-right:-36px;z-index:4}
-.hero-chibis .c2{height:100%;margin-right:-30px;z-index:3}
-.hero-chibis .c3{height:90%;margin-right:-24px;z-index:2}
-.hero-chibis .c4{height:86%;z-index:1}
-@media(max-width:1000px){.hero-chibis{height:min(340px,50vw)}.hero-chibis .c1{margin-right:-24px}.hero-chibis .c2{margin-right:-20px}.hero-chibis .c3{margin-right:-16px}}
-@media(max-width:700px){.hero-chibis{height:min(250px,55vw);right:-4px;opacity:.92}.hero-chibis .c4{display:none}.hero-content{max-width:100%}}
-@media(max-width:480px){.hero-chibis{height:min(200px,58vw)}.hero-chibis .c3{display:none}}
+.hero{position:relative;min-height:720px;display:flex;align-items:center;overflow:hidden;background:#0e0f14}
+.hero-bg{position:absolute;inset:0;background-image:linear-gradient(105deg,#0b0c11 0%,#0b0c11f5 32%,#0b0c11c8 52%,#0b0c1180 70%,#0b0c1140 100%),linear-gradient(0deg,#0c0d12 0%,transparent 42%),url("art/hero-bg.jpg");background-size:cover;background-position:center 38%}
+.hero-art{position:absolute;right:0;bottom:0;top:auto;height:min(560px,78%);width:min(48%,620px);display:flex;align-items:flex-end;justify-content:flex-end;gap:0;pointer-events:none;z-index:2;padding-right:max(8px,calc((100vw - 1200px)/2))}
+.hero-art img{height:100%;width:auto;max-width:none;object-fit:contain;object-position:bottom;filter:drop-shadow(0 10px 24px #000b);user-select:none}
+.hero-art .a1{height:100%;margin-right:-48px;z-index:3}
+.hero-art .a2{height:94%;margin-right:-42px;z-index:2}
+.hero-art .a3{height:86%;z-index:1}
+
+
+
+
+
+
+@media(max-width:1000px){}
+@media(max-width:700px){.hero-content{max-width:100%}}
+@media(max-width:480px){}
 .hero:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 76% 48%,#ff8a1a25,transparent 35%),linear-gradient(115deg,transparent 62%,#ff7a1a0b 62.2%,transparent 63%)}
-.hero-content{position:relative;z-index:2;padding:88px 0 105px;max-width:650px}
+.hero-content{position:relative;z-index:3;padding:96px 0 110px;max-width:520px}
 .eyebrow{display:flex;align-items:center;gap:12px;color:var(--gold);font-size:11px;font-weight:900;letter-spacing:.24em;text-transform:uppercase}.eyebrow:before{content:"";width:38px;height:2px;background:var(--orange)}
 h1,h2,h3,.display{font-family:"Barlow Condensed",Impact,sans-serif;text-transform:uppercase}
 h1{font-size:clamp(66px,9vw,116px);line-height:.82;letter-spacing:-.025em;margin:22px 0 18px;text-shadow:0 5px 28px #000}h1 span{display:block;color:var(--orange);text-shadow:0 4px 24px #ff6b1b45}
@@ -40,10 +45,11 @@ h1{font-size:clamp(66px,9vw,116px);line-height:.82;letter-spacing:-.025em;margin
 .section{padding:88px 0}.section-kicker{font-size:11px;font-weight:900;color:var(--orange);letter-spacing:.22em;text-transform:uppercase}.section-title{font-size:clamp(38px,5vw,58px);line-height:.98;margin:10px 0 14px}.section-intro{max-width:640px;color:var(--muted);margin:0 0 36px}
 .feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{position:relative;overflow:hidden;min-height:250px;padding:28px;background:linear-gradient(145deg,#20232e,#13151c);border:1px solid var(--line);border-radius:8px}.feature:after{content:"";position:absolute;width:170px;height:170px;right:-50px;bottom:-75px;border:1px solid #ff9a3a33;border-radius:50%;box-shadow:0 0 0 18px #ff9a3a08,0 0 0 38px #ff9a3a06}.feature-icon{width:48px;height:48px;display:grid;place-items:center;border-radius:7px;background:#ff7a1a1c;color:var(--gold);font-size:24px;margin-bottom:22px}.feature h3{font-size:27px;margin:0 0 7px;letter-spacing:.03em}.feature p{font-size:13px;color:var(--muted);margin:0;max-width:300px}
 .world{background:linear-gradient(180deg,#11131a,#17141a 100%);border-block:1px solid var(--line)}.world-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.world-art{min-width:0;display:flex;align-items:center;justify-content:center;border-radius:10px;background:#17141a;overflow:hidden}.world-art img{display:block;max-width:100%;width:auto;height:auto;max-height:560px;object-fit:contain;border-radius:10px}.world-copy{min-width:0}.world-copy p{color:var(--muted)}.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}.tags span{border:1px solid #ffffff25;padding:7px 11px;border-radius:3px;color:#ddd;font-size:11px;font-weight:700}
-.download{background:radial-gradient(ellipse at 50% 0%,#ff7a1a18,transparent 58%),#101117}.download-head{text-align:center;max-width:720px;margin:0 auto 38px}.download-head .section-intro{margin-inline:auto}.download-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.download-card{background:linear-gradient(145deg,#20232e,#151720);border:1px solid #ffffff20;border-radius:8px;padding:28px;display:flex;flex-direction:column;min-height:265px;transition:.2s}.download-card:hover{border-color:#ff7a1a99;transform:translateY(-5px)}.download-card .platform{font-size:11px;color:var(--gold);font-weight:900;letter-spacing:.16em}.download-card h3{font-size:32px;margin:12px 0 5px}.download-card p{color:var(--muted);font-size:12px;margin:0 0 25px}.download-card .btn{margin-top:auto;width:100%}.download-card.web{background:linear-gradient(145deg,#42251c,#1b1720);border-color:#ff7a1a70}
+.download{background:radial-gradient(ellipse at 50% 0%,#ff7a1a18,transparent 58%),#101117}.download-head{text-align:center;max-width:720px;margin:0 auto 38px}.download-head .section-intro{margin-inline:auto}.download-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.download-card{background:linear-gradient(145deg,#20232e,#151720);border:1px solid #ffffff20;border-radius:8px;padding:28px;display:flex;flex-direction:column;min-height:265px;transition:.2s}.download-card:hover{border-color:#ff7a1a99;transform:translateY(-5px)}.download-card .platform{font-size:11px;color:var(--gold);font-weight:900;letter-spacing:.16em}.download-card h3{font-size:32px;margin:12px 0 5px}.download-card p{color:var(--muted);font-size:12px;margin:0 0 25px}.download-card .btn{margin-top:auto;width:100%}.download-card.web{background:linear-gradient(145deg,#42251c,#1b1720);border-color:#ff7a1a70}
 .gift{padding:64px 0;background:#171920}.gift-box{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:32px 38px;border:1px solid #ff9a3a4a;border-radius:9px;background:linear-gradient(105deg,#2a1b1b,#171920 70%)}.gift-box h2{font-size:38px;margin:0 0 4px}.gift-box p{margin:0;color:var(--muted);font-size:13px}
 footer{padding:32px 0;background:#090a0e;border-top:1px solid var(--line);color:#aaa}.footer-row{display:flex;justify-content:space-between;gap:24px;align-items:center}.footer-brand{font:900 22px "Barlow Condensed";color:#fff}.footer-brand span{color:var(--orange)}footer small{font-size:10px;max-width:650px;display:block;margin-top:8px;color:#777}
-@media(max-width:800px){.navlinks{gap:15px}.navlinks a:not(.nav-cta){display:none}.menu{display:block}.hero{min-height:630px}.hero-bg{background-position:70% center;background-image:linear-gradient(90deg,#0b0c11f2,#0b0c11c0 55%,#0b0c1180),linear-gradient(0deg,#0c0d12 0%,transparent 48%),url("art/hero-bg.jpg")}.hero-content{padding:95px 0}.world-grid{grid-template-columns:1fr;gap:28px}.world-art{order:2}.world-art img{max-height:500px}.feature-grid{grid-template-columns:1fr}.download-grid{grid-template-columns:1fr}.download-card{min-height:220px}.section{padding:65px 0}.gift-box{align-items:flex-start;flex-direction:column}.stats-row{grid-template-columns:1fr}.stat{border-right:0;border-bottom:1px solid var(--line);padding:14px 18px}.stat:last-child{border:0}.footer-row{align-items:flex-start;flex-direction:column}}
+@media(max-width:1100px){.download-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:800px){.navlinks{gap:15px}.navlinks a:not(.nav-cta){display:none}.menu{display:block}.hero{min-height:630px}.hero-bg{background-position:65% center;background-image:linear-gradient(90deg,#0b0c11f5,#0b0c11d0 50%,#0b0c1190),linear-gradient(0deg,#0c0d12 0%,transparent 48%),url("art/hero-bg.jpg")}.hero-art{width:min(55%,420px);height:min(380px,55%)}.hero-art .a3{display:none}.hero-content{padding:95px 0}.world-grid{grid-template-columns:1fr;gap:28px}.world-art{order:2}.world-art img{max-height:500px}.feature-grid{grid-template-columns:1fr}.download-grid{grid-template-columns:1fr}.download-card{min-height:220px}.section{padding:65px 0}.gift-box{align-items:flex-start;flex-direction:column}.stats-row{grid-template-columns:1fr}.stat{border-right:0;border-bottom:1px solid var(--line);padding:14px 18px}.stat:last-child{border:0}.footer-row{align-items:flex-start;flex-direction:column}}
 @media(max-width:460px){.wrap{width:min(var(--max),calc(100% - 30px))}.brand{font-size:21px}.brand img{width:36px;height:36px}h1{font-size:62px}.hero{min-height:590px}.hero-content{padding:78px 0}.btn{width:100%}.actions{gap:9px}.section-title{font-size:42px}.gift-box{padding:25px}}
 </style>
 </head>
@@ -57,11 +63,10 @@ footer{padding:32px 0;background:#090a0e;border-top:1px solid var(--line);color:
 <main>
 <section class="hero">
 <div class="hero-bg"></div>
-<div class="hero-chibis" aria-hidden="true">
-<img class="c1" src="art/naruto-chibi-trans.png" alt="">
-<img class="c2" src="art/team-chibi.png" alt="">
-<img class="c3" src="art/hinata-chibi-trans.png" alt="">
-<img class="c4" src="art/sasuke-chibi-trans.png" alt="">
+<div class="hero-art" aria-hidden="true">
+<img class="a1" src="art/naruto-clean.png" alt="">
+<img class="a2" src="art/sasuke-clean.png" alt="">
+<img class="a3" src="art/naruto_stand_crop.png" alt="">
 </div>
 <div class="wrap"><div class="hero-content">
 <div class="eyebrow">A new shinobi legend begins</div>
@@ -71,7 +76,7 @@ footer{padding:32px 0;background:#090a0e;border-top:1px solid var(--line);color:
 <a class="btn btn-primary" href="https://narutomobie.shares.zrok.io/play" target="_blank" rel="noopener">▶ Chơi ngay trên web</a>
 <a class="btn btn-outline" href="#download">↓ Tải phiên bản game</a>
 </div>
-<div class="hero-note"><b>ANDROID · PC · WEB</b> &nbsp;|&nbsp; Khởi đầu hành trình nhẫn giả của bạn</div>
+<div class="hero-note"><b>ANDROID · iOS · PC · WEB</b> &nbsp;|&nbsp; Khởi đầu hành trình nhẫn giả của bạn</div>
 </div></div>
 </section>
 <div class="stats"><div class="wrap stats-row">
@@ -97,6 +102,7 @@ footer{padding:32px 0;background:#090a0e;border-top:1px solid var(--line);color:
 <div class="download-grid">
 <article class="download-card web"><span class="platform">PLAY IN BROWSER</span><h3>WEB GAME</h3><p>Vào game trực tiếp trên trình duyệt, không cần tải bộ cài.</p><a class="btn btn-primary" href="https://narutomobie.shares.zrok.io/play" target="_blank" rel="noopener">▶ Chơi trên web</a></article>
 <article class="download-card"><span class="platform">ANDROID VERSION</span><h3>ANDROID APK</h3><p>Tải bộ cài APK dành cho điện thoại và máy tính bảng Android.</p><a class="btn btn-outline" href="https://gofile.io/d/2bVipv7Z" target="_blank" rel="noopener">↓ Tải APK</a></article>
+<article class="download-card"><span class="platform">IOS / IPHONE</span><h3>IOS IPA</h3><p>Tải phiên bản dành cho iPhone / iPad (file IPA).</p><a class="btn btn-outline" href="https://gofile.io/d/mRQTLyt6" target="_blank" rel="noopener">↓ Tải IPA</a></article>
 <article class="download-card"><span class="platform">WINDOWS VERSION</span><h3>PC CLIENT</h3><p>Tải phiên bản dành cho máy tính Windows.</p><a class="btn btn-outline" href="https://gofile.io/d/mokP0bcl" target="_blank" rel="noopener">↓ Tải cho PC</a></article>
 </div>
 </div></section>
