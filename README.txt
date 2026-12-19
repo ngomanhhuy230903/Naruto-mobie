@@ -1,20 +1,18 @@
-NARUTO SHADOW RISING - WEBSITE DEMO
-===================================
+SHINOBIGENESIS WEBSITE
+======================
 
-1) Đây là demo tĩnh, có index.html và trang /giftcode/.
-2) Ảnh trong thư mục art/ là minh họa SVG tự tạo cho demo, không phải ảnh chính thức của game.
-3) Link APK/IPA đang là example.com. Hãy thay bằng URL tải thật của bạn.
-4) Để đưa lên GitHub:
-   - Tạo repository Public tên naruto-shadow-rising
-   - Giải nén ZIP trên máy
-   - Mở repository > Add file > Upload files
-   - Kéo toàn bộ NỘI DUNG thư mục naruto-shadow-rising-demo vào trang upload
-   - Commit changes
-5) Trên Cloudflare:
-   - Workers & Pages > Create > Pages > Connect to Git
-   - Chọn repository naruto-shadow-rising
-   - Framework preset: None
-   - Build command: để trống
-   - Build output directory: /
-   - Deploy
-6) Sau khi có link pages.dev, thay link tải game bằng URL file thật.
+1. Giải nén ZIP.
+2. Upload toàn bộ nội dung thư mục ShinobiGenesis lên GitHub repository đang kết nối Cloudflare.
+3. Commit/push để Cloudflare tự deploy.
+
+Các link đã được gắn:
+- Web game: https://narutomobie.shares.zrok.io/play
+- Android APK: https://gofile.io/d/2bVipv7Z
+- PC: https://gofile.io/d/TlExzhMw
+- Giftcode: /giftcode/
+
+Lưu ý:
+- Hero artwork và poster Naruto đang tải từ các URL bên ngoài; cần có Internet để hiển thị. Nếu nguồn ảnh đổi link hoặc chặn hotlink, hãy thay bằng ảnh bạn có quyền sử dụng và lưu trong thư mục art/.
+- Hình ảnh Naruto thuộc quyền sở hữu của các chủ sở hữu bản quyền tương ứng. Hãy kiểm tra quyền sử dụng trước khi phát hành/kinh doanh.
+- Giftcode WELCOME-S1-DEMO là mã minh họa có sẵn từ source cũ, chưa xác nhận hoạt động.
+- Trang chỉ cung cấp Android, PC và Web vì hiện chưa có link iOS.
