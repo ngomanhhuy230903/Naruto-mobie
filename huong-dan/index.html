@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101014"><meta name="description" content="Hướng dẫn chơi ShinobiGenesis bằng hình ảnh cho người mới: sảnh, đội hình, nâng ninja, PvE, boss, PvP, bang hội, sự kiện.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<title>Hướng dẫn tân thủ — ShinobiGenesis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+
+:root{--bg:#0c0d12;--pan:#1c1e29;--pan2:#151720;--line:#ffffff20;--tx:#f6f2eb;--mu:#a7a7b1;--gold:#ffc15a;--or:#ff7a1a;--red:#d83a35;--cy:#ff9b3d;--orange:#ff7a1a}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.65 "Be Vietnam Pro",system-ui,sans-serif}
+h1,h2,h3{font-family:"Barlow Condensed",Impact,sans-serif;text-transform:uppercase;font-weight:800;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:44px;color:var(--gold);margin-bottom:10px}
+h3{font-size:27px;color:#fff;margin:36px 0 10px}
+p{margin:0 0 14px;max-width:70ch}b,strong,th{font-weight:600}a{color:var(--cy)}
+ul,ol{padding-left:22px;margin:0 0 14px;max-width:70ch}li{margin:5px 0}
+.wrap{display:grid;grid-template-columns:232px minmax(0,1fr);max-width:1240px;margin:auto}
+.toc{position:sticky;top:76px;height:calc(100vh - 76px);overflow:auto;padding:20px 10px 20px 18px;border-right:1px solid var(--line);font-size:14px}
+.toc img{width:170px;display:block;margin:0 0 14px}
+.toc a{display:block;padding:7px 10px;color:var(--mu);text-decoration:none;border-left:3px solid transparent}
+.toc a:hover{color:#fff}.toc a.on{color:var(--gold);border-color:var(--or);background:var(--pan2)}
+main{padding:0 36px 80px;min-width:0}
+.intro{padding:44px 0 26px}
+.intro h1{font-size:clamp(46px,7vw,82px);color:#fff;text-transform:uppercase}.intro h1 em{font-style:normal;color:var(--or)}
+.intro p{font-size:18px;color:var(--mu)}
+section{padding:44px 0 12px;border-top:1px solid var(--line)}
+.i{width:30px;height:30px;border-radius:5px;vertical-align:middle;object-fit:contain;margin-right:5px}
+.shot{margin:18px 0 26px}.pic{position:relative;border:3px solid #b9c4ca;border-radius:12px;overflow:hidden;background:#000}
+.pic img{display:block;width:100%;height:auto}
+.pic b,.leg li::before,.step>li::before{background:var(--red);color:#fff;border-radius:50%;display:grid;place-items:center;font-size:14px;line-height:1}
+.pic b{position:absolute;width:28px;height:28px;transform:translate(-50%,-50%);border:2px solid #fff;box-shadow:0 1px 5px #000a}
+figcaption{font-size:14px;color:var(--mu);margin-top:8px}
+.leg{list-style:none;counter-reset:n;padding:0;margin:12px 0 0;max-width:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:6px 22px;font-size:15px}
+.leg li{counter-increment:n;display:grid;grid-template-columns:26px 1fr;gap:9px;margin:0}
+.leg li>*{grid-column:2}.leg li::before{content:counter(n);width:24px;height:24px;font-size:13px}
+.step{list-style:none;counter-reset:s;padding:0;max-width:none}
+.step>li{counter-increment:s;position:relative;padding:0 0 18px 54px;margin:0}
+.step>li::before{content:counter(s);position:absolute;left:0;top:0;width:36px;height:36px;font:800 22px "Barlow Condensed",sans-serif}
+.step>li::after{content:"";position:absolute;left:17px;top:40px;bottom:4px;width:2px;background:var(--line)}.step>li:last-child::after{display:none}
+.step strong{color:var(--gold);display:block;font-size:17px}
+.t{overflow-x:auto;margin:14px 0 24px}table{border-collapse:collapse;width:100%;font-size:15px}
+th{text-align:left;color:var(--gold);background:var(--pan2);white-space:nowrap}td,th{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{font-weight:600;color:#fff;white-space:nowrap}.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.note{background:var(--pan);border-radius:8px;padding:14px 18px;margin:16px 0 22px;max-width:76ch}.note.w{background:#4a2317}.note b:first-child{color:var(--gold)}
+.g{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));margin:16px 0 24px}
+.c{background:var(--pan);border-radius:10px;padding:16px}.c p{font-size:15px;margin:6px 0 0}.c h4{margin:0;font:600 17px/1.3 "Be Vietnam Pro",sans-serif;color:var(--gold)}
+.c>img{height:112px;max-width:100%;object-fit:contain;display:block;margin:0 auto 10px}
+.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}.res .c{display:grid;grid-template-columns:56px 1fr;gap:12px}.res .c>img{width:56px;height:56px;margin:0;border-radius:8px}
+.heads{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:10px 0 0}.heads figure{margin:0;text-align:center;font-size:12.5px;line-height:1.3}.heads img{width:100%;height:auto;max-width:66px;aspect-ratio:1;border:2px solid var(--or);border-radius:8px}
+.row3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:14px}
+.el{display:flex;gap:28px;align-items:center;flex-wrap:wrap}.el svg{width:320px;max-width:100%;flex:none}.el div{flex:1;min-width:260px}
+#today{background:var(--pan);border-radius:10px;padding:18px;margin:16px 0}
+#today label{display:flex;gap:11px;padding:7px 0;border-bottom:1px solid var(--line);cursor:pointer}#today input{width:20px;height:20px;accent-color:var(--or);flex:none;margin-top:3px}
+#today input:checked+span{color:var(--mu);text-decoration:line-through}#today h4{margin:0 0 6px;font:600 17px "Be Vietnam Pro",sans-serif;color:var(--gold)}
+#open{margin-bottom:14px}
+.time{list-style:none;padding:0;max-width:none}.time li{display:grid;grid-template-columns:120px 1fr;gap:14px;padding:8px 0;border-bottom:1px solid var(--line);margin:0}.time b{color:var(--gold);font-variant-numeric:tabular-nums}
+details{border-bottom:1px solid var(--line);padding:12px 0;max-width:76ch}summary{cursor:pointer;font-weight:600;color:#fff}details p{margin:8px 0 0}
+a:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--cy);outline-offset:2px}
+@media(max-width:860px){.wrap{display:block}.toc{top:64px;z-index:5;height:auto;display:flex;padding:0 8px;background:var(--bg);border:0;border-bottom:1px solid var(--line);white-space:nowrap}.toc img{display:none}.toc a{border-left:0;border-bottom:3px solid transparent;padding:12px 10px}main{padding:0 16px 60px}html{scroll-padding-top:124px}h2{font-size:36px}.row3{grid-template-columns:1fr}.pic b{width:20px;height:20px;font-size:11px;border-width:1px}.time li{grid-template-columns:92px 1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.toc,.topbar{display:none}.wrap{display:block}}
+.topbar{height:76px;position:sticky;top:0;z-index:20;background:#0c0d12ed;backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{display:flex;align-items:center;gap:12px;font:900 25px/1 "Barlow Condensed",sans-serif;letter-spacing:.04em}.brand img{width:43px;height:43px}.brand em{font-style:normal;color:var(--orange)}
+.navlinks{display:flex;align-items:center;gap:28px;color:#d3d1d0;font-size:13px;font-weight:700}.navlinks a:hover{color:var(--gold)}.nav-cta{padding:10px 17px;border-radius:5px;background:var(--orange);color:#17110d;font-weight:900}
+.menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:7px;padding:8px 11px}.site{width:min(1200px,calc(100% - 44px));margin:auto}footer{padding:32px 0;background:#090a0e;border-top:1px solid var(--line);color:#aaa}.footer-row{display:flex;justify-content:space-between;gap:24px;align-items:center}.footer-brand{font:900 22px "Barlow Condensed";color:#fff}.footer-brand span{color:var(--orange)}footer small{font-size:10px;max-width:650px;display:block;margin-top:8px;color:#777}.footer-links{display:flex;align-items:center;gap:20px;flex-wrap:wrap;font-size:13px;font-weight:700}.footer-links a:hover{color:var(--gold)}
+.topbar a,.footer-links a{color:inherit;text-decoration:none}.topbar .nav-cta{color:#17110d}.topbar [aria-current]{color:var(--gold)}.topbar svg{width:18px}
+@media(max-width:1000px){.navlinks a:not(.nav-cta){display:none}.menu{display:block}.navlinks.show{display:flex;position:absolute;top:75px;left:0;right:0;padding:18px 22px;background:#101117;flex-direction:column;align-items:stretch;border-bottom:1px solid #ffffff22}.navlinks.show a{display:block!important}}
+@media(max-width:860px){.topbar{height:64px}.navlinks.show{top:63px}.brand{font-size:21px}.brand img{width:36px;height:36px}.footer-row{align-items:flex-start;flex-direction:column}}
+@media(max-width:460px){.site{width:calc(100% - 30px)}.nav{gap:10px}.navlinks:not(.show) .nav-cta{display:none}}
+</style></head><body><header class="topbar"><div class="site nav">
+<a class="brand" href="../"><img src="../art/ninja-emblem.svg" alt=""><span>SHINOBI<em>GENESIS</em></span></a>
+<nav class="navlinks" aria-label="Điều hướng"><a href="../#features">Tính năng</a><a href="../#world">Thế giới Naruto</a><a href="./" aria-current="page">Hướng dẫn chơi</a><a href="../giftcode/">Giftcode</a><a href="../#ios-guide">Hướng dẫn iOS</a><a href="https://docs.google.com/spreadsheets/d/1iKG8ZYaESYuXzSJJ8Favjaps-FvYgQRocY41TgsbKAE/edit?gid=0#gid=0" target="_blank" rel="noopener">Góp ý</a><a href="https://discord.gg/S77u3GGC8u" target="_blank" rel="noopener">Discord</a><a class="nav-cta" href="../#download">Tải game</a></nav>
+<button class="menu" onclick="document.querySelector('.navlinks').classList.toggle('show')" aria-label="Mở menu">☰</button>
+</div></header><div class="wrap">
+<nav class="toc" aria-label="Mục lục">
+<a href="#sanh">1. Sảnh chính</a><a href="#tien">2. Tài nguyên</a><a href="#doi">3. Đội hình, khắc hệ</a><a href="#danh">4. Chiến đấu, càn quét</a><a href="#manh">5. Làm ninja mạnh lên</a><a href="#pve">6. Đánh máy (PvE)</a><a href="#boss">7. Boss và Raid</a><a href="#pvp">8. Đấu người (PvP)</a><a href="#bang">9. Bang hội</a><a href="#cat">10. Làng Cát</a><a href="#doithuong">11. Sự kiện, shop, quà</a><a href="#ngay">12. Lịch mỗi ngày</a><a href="#hoi">13. Hỏi nhanh</a></nav>
+<main>
+<div class="intro"><h1>Tân thủ <em>từ A đến Z</em></h1>
+<p>Chưa chơi bao giờ cũng theo được. Đọc mục 1 để làm quen với sảnh; các mục sau mở ra khi cần. Mọi giờ trong bài là giờ Việt Nam.</p></div>
+
+<section id="sanh"><h2>1. Sảnh chính</h2>
+<p>Vừa đăng nhập là bạn đứng ở sảnh. Vuốt trái, phải để xem hết làng. Mỗi toà nhà là một chế độ chơi.</p>
+<figure class="shot"><div class="pic"><img src="img/hud.webp" width="1136" height="640" alt="Sảnh chính với các nút được đánh số" loading="lazy"><b style="left:8.5%;top:15%">1</b><b style="left:33.5%;top:5.5%">2</b><b style="left:58%;top:5.5%">3</b><b style="left:82%;top:5.5%">4</b><b style="left:16%;top:12%">5</b><b style="left:33%;top:13%">6</b><b style="left:42%;top:13%">7</b><b style="left:51%;top:13%">8</b><b style="left:60.5%;top:13%">9</b><b style="left:70%;top:13%">10</b><b style="left:79.5%;top:13%">11</b><b style="left:23.5%;top:29%">12</b><b style="left:5.5%;top:50%">13</b><b style="left:91%;top:20%">14</b><b style="left:91%;top:34%">15</b><b style="left:91%;top:48%">16</b><b style="left:91%;top:62%">17</b><b style="left:91%;top:77%">18</b></div><figcaption>Ảnh ghép từ hình trong game để chú thích. Vị trí nút có thể xê dịch chút ít theo màn hình của bạn.</figcaption><ol class="leg"><li>Avatar: hồ sơ, đổi tên, cài đặt, nhập giftcode</li><li>Thể lực. Bấm dấu + để mua</li><li>Vàng. Bấm dấu + để mua</li><li>Kim cương (KC)</li><li>Bông tuyết: ẩn hoặc hiện hàng biểu tượng</li><li>SIGN-IN: điểm danh</li><li>EVENTS: sự kiện và đổi thưởng</li><li>GIFT: quà</li><li>Raid Boss</li><li>Battle Pass (Hành Trình Nhẫn Giả)</li><li>Cây Noel</li><li>World Boss: Thập Vĩ</li><li>Chat</li><li>NINJA: xem và nâng cấp ninja</li><li>BAG: túi đồ</li><li>TEAM: tình bạn giữa các ninja</li><li>QUEST: thành tựu</li><li>DAILY: nhiệm vụ ngày</li></ol></figure>
+<h3>Bản đồ làng</h3>
+<figure class="shot"><div class="pic"><img src="img/lobbyL.webp" width="1249" height="640" alt="Nửa trái của làng" loading="lazy"></div><figcaption>Nửa trái. Vuốt sang trái hết cỡ để thấy Tháp Thất Lạc.</figcaption></figure>
+<figure class="shot"><div class="pic"><img src="img/lobbyR.webp" width="1249" height="640" alt="Nửa phải của làng" loading="lazy"></div><figcaption>Nửa phải. Cổng Làng Cát nằm ở mép phải.</figcaption></figure>
+<div class="t"><table><tr><th>Số</th><th>Toà nhà</th><th>Để làm gì</th><th>Mở ở cấp đội</th></tr>
+<tr><td>1</td><td>Cốt Truyện</td><td>Đánh ải, kiếm vàng, EXP, mảnh</td><td>1</td></tr>
+<tr><td>2</td><td>Thư</td><td>Nhận thưởng hạng, boss, bang chiến</td><td>1</td></tr>
+<tr><td>3</td><td>Shop Bí Kíp</td><td>Rút rương bí kíp</td><td>1</td></tr>
+<tr><td>4</td><td>Học Viện Ninja</td><td>Học, ghép, khảm bí kíp</td><td>52</td></tr>
+<tr><td>5</td><td>Đấu Trường</td><td>PvP 1 đội: thường, Giới Hạn, Chân Lý</td><td>10</td></tr>
+<tr><td>6</td><td>Nhiệm Vụ Ninja</td><td>EXP đội, mảnh thuật bậc cao</td><td>40</td></tr>
+<tr><td>7</td><td>Bang Hội</td><td>Sùng bái, boss guild, bang chiến</td><td>30</td></tr>
+<tr><td>8</td><td>Shop Lục Đạo</td><td>Mua đồ bằng KC, mỗi ngày có ô giảm 20%</td><td>30</td></tr>
+<tr><td>9</td><td>Lôi Đài Kage</td><td>PvP 3 đội, thắng 2</td><td>52</td></tr>
+<tr><td>10</td><td>Vĩ Thú</td><td>Nuôi vĩ thú cho từng ninja</td><td>1</td></tr>
+<tr><td>11</td><td>Tranh Bá</td><td>15 ải liên tục, nguồn vàng lớn nhất</td><td>30</td></tr>
+<tr><td>12</td><td>Cứ Điểm</td><td>Chiếm mỏ 4 giờ, đi cướp mỏ</td><td>30</td></tr>
+<tr><td>13</td><td>Thí Luyện</td><td>Ải đặc biệt theo thứ</td><td>25</td></tr>
+<tr><td>14</td><td>Săn Bắt</td><td>Rừng Săn Bắt, Làng Mưa</td><td>14</td></tr>
+<tr><td>15</td><td>Chinh Phục</td><td>Đánh Nhất Vĩ đến Cửu Vĩ</td><td>45</td></tr>
+<tr><td>16</td><td>Tháp Thất Lạc</td><td>Tháp tuần, Tháp Vô Cực, tháp mở rộng</td><td>60</td></tr>
+<tr><td>17</td><td>Làng Cát</td><td>Khu chơi riêng, có Đấu Rank</td><td></td></tr></table></div>
+<p>Ngoài ra, phía xa trên nền trời có Tiệm Boruto (cấp 90) và Đấu Trường LSV (cấp 70). Chat mở ở cấp 20, World Boss và bang chiến ở cấp 70.</p>
+</section>
+
+<section id="tien"><h2>2. Tài nguyên</h2>
+<p>Nhận ra từng món và biết nó dùng để làm gì thì sẽ không tiêu nhầm.</p>
+<div class="g res">
+<div class="c"><img src="img/icon_sp_big.webp" width="72" height="71" alt=""><div><h4>Thể lực (Ramen)</h4><p>Dùng để đánh ải. Hồi 1 điểm mỗi phút tới khi đầy (cấp 100 chứa 258).</p></div></div>
+<div class="c"><img src="img/i_1043.webp" width="72" height="72" alt=""><div><h4>Chìa khóa vàng</h4><p>10 đến 15 chìa đổi 10 hồn ninja mạnh nhất.</p></div></div>
+<div class="c"><img src="img/i_1042.webp" width="72" height="72" alt=""><div><h4>Chìa bạc</h4><p>10 chìa bạc đổi 1 chìa vàng.</p></div></div>
+<div class="c"><img src="img/i_raid_iron.webp" width="72" height="72" alt=""><div><h4>Chìa sắt</h4><p>Vé vào Raid Boss, mỗi trận 1 chìa.</p></div></div>
+<div class="c"><img src="img/i_1014.webp" width="72" height="72" alt=""><div><h4>Bí đỏ</h4><p>Nâng Bát Môn, đổi hồn ninja. Quý, đừng đổi lung tung.</p></div></div>
+<div class="c"><img src="img/i_ve.webp" width="72" height="72" alt=""><div><h4>Vé Thập Vĩ</h4><p>Mỗi vé đánh World Boss 1 trận. Rơi từ Raid bậc 8 và 9.</p></div></div>
+<div class="c"><img src="img/i_1021.webp" width="72" height="72" alt=""><div><h4>Kẹo</h4><p>Đổi hồn ninja, huân chương, khung avatar.</p></div></div>
+<div class="c"><img src="img/i_1005.webp" width="72" height="72" alt=""><div><h4>Huân chương</h4><p>Quay vòng quay, đổi ngọc cấp 5, hồn.</p></div></div>
+<div class="c"><img src="img/i_1022.webp" width="72" height="72" alt=""><div><h4>Búp bê, Tem</h4><p>50 đến 100 cái đổi 50 hồn ninja thường.</p></div></div>
+<div class="c"><img src="img/i_1015.webp" width="72" height="72" alt=""><div><h4>Táo</h4><p>Từ Đấu Trường Giới Hạn. 100 táo đổi 1 chìa vàng.</p></div></div>
+<div class="c"><img src="img/i_4001.webp" width="72" height="72" alt=""><div><h4>Thẻ Càn Quét</h4><p>Bỏ qua trận, nhận quà ngay ở ải đã 3 sao.</p></div></div>
+<div class="c"><img src="img/i_1003.webp" width="72" height="72" alt=""><div><h4>Thiên Đường, Động Lực, Chiến Thuật</h4><p>Sách EXP cho ninja. Ninja không vượt được cấp đội.</p></div></div></div>
+<h3>Kiếm vàng ở đâu</h3>
+<ul><li>Tranh Bá Siêu Khó: 30 triệu vàng và 30.000 KC cho một lượt mỗi ngày (VIP 10).</li>
+<li>World Boss: hạng 1 đến 10 được 50 triệu. Boss Guild: hạng 1 đến 5 được 10 triệu.</li>
+<li>Mua bằng KC (dấu + cạnh vàng): VIP 10 mua được 80 lần, tổng 32.400 KC đổi ít nhất 32,4 triệu vàng, có 20% cơ hội nhân đôi mỗi lần.</li></ul>
+<h3>Đồ rơi thêm khi tiêu thể lực</h3>
+<p>Cứ đánh chế độ nào tốn thể lực là có cơ hội rơi thêm, tới mức trần mỗi ngày: 200 Kẹo, 100 Bí đỏ, 100 Chìa bạc, 10 Chìa vàng, 3 Chìa sắt. Vì thế đừng để thể lực đầy mà không dùng.</p>
+</section>
+
+<section id="doi"><h2>3. Đội hình và khắc hệ</h2>
+<p>Mỗi trận ra tối đa 5 ninja, không được trùng nhau. Mỗi ninja có hàng cố định. Hàng trước chịu đòn, hàng giữa và hàng sau gây sát thương hoặc hỗ trợ. Thiếu hàng trước thì hàng sau gục rất nhanh.</p>
+<figure class="shot"><div class="pic"><img src="img/chon.webp" width="880" height="455" alt="Bảng chọn ninja với các thẻ lọc bên phải" loading="lazy"></div><figcaption>Bảng chọn ninja. Các thẻ bên phải dùng để lọc; ở màn xếp đội thường, thẻ là Toàn, Trước, Giữa, Sau, Lính.</figcaption></figure>
+<h3>Gợi ý ninja theo chỉ số</h3>
+<p>Bốn ninja có tổng chỉ số gốc cao nhất mỗi hàng, so ở bậc 17 cấp 100, chưa tính kỹ năng. Đây là điểm bắt đầu an toàn, không phải bảng xếp hạng tuyệt đối: kỹ năng khống chế, hồi máu có thể đáng giá hơn chỉ số.</p>
+<div class="row3">
+<div class="c"><h4>Hàng trước</h4><div class="heads"><figure><img src="img/h10460.webp" width="84" height="84" alt="">Hokage II</figure><figure><img src="img/h10700.webp" width="84" height="84" alt="">6P-Madara</figure><figure><img src="img/h10540.webp" width="84" height="84" alt="">Senju Hashirama</figure><figure><img src="img/h11060.webp" width="84" height="84" alt="">Baryon Naruto</figure></div></div>
+<div class="c"><h4>Hàng giữa</h4><div class="heads"><figure><img src="img/h10880.webp" width="84" height="84" alt="">Sage Hashirama</figure><figure><img src="img/h11020.webp" width="84" height="84" alt="">Hagoromo</figure><figure><img src="img/h10570.webp" width="84" height="84" alt="">6P-Obito</figure><figure><img src="img/h11090.webp" width="84" height="84" alt="">Kawaki (Karma)</figure></div></div>
+<div class="c"><h4>Hàng sau</h4><div class="heads"><figure><img src="img/h10850.webp" width="84" height="84" alt="">Shukaku Gaara</figure><figure><img src="img/h10380.webp" width="84" height="84" alt="">Pain</figure><figure><img src="img/h10970.webp" width="84" height="84" alt="">Kashin Koji</figure><figure><img src="img/h10610.webp" width="84" height="84" alt="">Shisui</figure></div></div></div>
+<h3>Vòng khắc hệ</h3>
+<div class="el"><svg viewBox="0 0 320 300" role="img" aria-label="Hoả khắc Phong, Phong khắc Lôi, Lôi khắc Thổ, Thổ khắc Thuỷ, Thuỷ khắc Hoả"><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ffd65c"/></marker></defs>
+<g stroke="#ffd65c" stroke-width="3" marker-end="url(#a)"><path d="M191 65L242 102"/><path d="M262 156L242 217"/><path d="M196 248L132 248" /><path d="M80 217L58 156"/><path d="M78 102L129 65"/></g>
+<image href="img/e3.webp" x="133" y="13" width="54" height="54"/><image href="img/e2.webp" x="241" y="94" width="54" height="54"/><image href="img/e5.webp" x="200" y="221" width="54" height="54"/><image href="img/e1.webp" x="68" y="221" width="54" height="54"/><image href="img/e4.webp" x="25" y="94" width="54" height="54"/><image href="img/e6.webp" x="133" y="123" width="54" height="54"/></svg>
+<div><p>Mũi tên chỉ hệ bị khắc: <b>Hoả → Phong → Lôi → Thổ → Thuỷ → Hoả</b>.</p><ul><li>Đánh hệ mình khắc: sát thương tăng 15%.</li><li>Đánh hệ khắc mình: chỉ còn 90%.</li><li>Hệ Thể ở giữa: không khắc ai, không bị ai khắc.</li></ul>
+<p>Ninja đã thức tỉnh đổi hệ được: mở trang ninja, bấm vào biểu tượng hệ. Lần đầu miễn phí, các lần sau 50.000 KC. Hệ Thể không đổi được.</p></div></div>
+<h3>Tình bạn (nút TEAM)</h3>
+<p>Có những nhóm ninja như Đội 7 (Naruto, Sasuke, Sakura) cho thêm chỉ số. Mở nút TEAM để xem ninja của bạn thuộc nhóm nào.</p>
+</section>
+
+<section id="danh"><h2>4. Chiến đấu và càn quét</h2>
+<ol class="step"><li><strong>Chọn ải, xem địch</strong>Nhìn đội hình địch và đồ có thể rơi trước khi vào.</li><li><strong>Xếp 5 ninja</strong>Lọc theo Trước, Giữa, Sau để chọn cho nhanh.</li><li><strong>Ra trận</strong>Ninja tự di chuyển và tự đánh. Ở PvE bạn có thể tự tung chiêu lớn, hoặc bật nút Auto ở góc phải để máy tung giúp. Ngay phía trên là nút tốc độ, tối đa ×3.</li><li><strong>Thắng 3 sao</strong>Từ đó ải này càn quét được.</li></ol>
+<figure class="shot"><div class="pic"><img src="img/ai.webp" width="946" height="544" alt="Khung thông tin ải" loading="lazy"><b style="left:29%;top:60%">1</b><b style="left:29%;top:85%">2</b><b style="left:78.5%;top:77%">3</b><b style="left:90.5%;top:77%">4</b><b style="left:77%;top:60%">5</b></div><figcaption>Khung thông tin một ải (ảnh mẫu, các ô để trống).</figcaption><ol class="leg"><li>Đội hình địch</li><li>Đồ có thể rơi và tỉ lệ</li><li>Tự đánh: lặp lại trận liên tục</li><li>Vào trận</li><li>Quét 1 hoặc Quét 10 bằng Thẻ Càn Quét</li></ol></figure>
+<h3>Quét nhanh khi thiếu một món</h3>
+<p>Khi cần mảnh, mở món đó và dùng Quét nhanh: game tự quét mọi ải 3 sao có rơi món ấy.</p>
+<figure class="shot"><div class="pic"><img src="img/quet.webp" width="570" height="350" alt="Hộp Quét nhanh" loading="lazy"></div><figcaption>Chọn độ khó muốn quét rồi bấm Quét. Lựa chọn được nhớ cho lần sau.</figcaption></figure>
+</section>
+
+<section id="manh"><h2>5. Làm ninja mạnh lên</h2>
+<p>Có nhiều hệ thống, nhưng tất cả nằm trong nút NINJA, Học Viện và nhà Vĩ Thú. Bảng này xếp theo thứ tự nên làm với một nick mới.</p>
+<div class="t"><table><tr><th>Việc</th><th>Được gì</th><th>Tốn gì</th><th>Trần</th></tr>
+<tr><td>Tăng bậc</td><td>Tăng chỉ số lớn, mở và nâng đời kỹ năng</td><td>Đủ 6 thuật của bậc, hồn của chính ninja đó</td><td>Bậc 17</td></tr>
+<tr><td>Bát Môn</td><td>Máu, công, thủ</td><td>Bí đỏ, vàng, KC</td><td>Cấp 200</td></tr>
+<tr><td>Nhẫn cụ</td><td>Chỉ số %, sát thương chuẩn. 6 ô</td><td>Nâng bằng nhẫn cụ cùng dòng, vàng, KC</td><td>Theo món</td></tr>
+<tr><td>Bí kíp</td><td>Thêm kỹ năng. 6 ô: Phong, Lôi, Thuỷ, Hoả, Thổ, Âm Dương</td><td>Cho ăn bí kíp thừa</td><td>Cấp 15, loại cao nhất cấp 20</td></tr>
+<tr><td>Ngọc</td><td>Lục, Huyết thạch, Lam, Né, Hút Máu, Sát Thương Chí Mạng. 6 ô</td><td>Ghép nhiều viên giống nhau lên cấp sau</td><td>Cấp 10</td></tr>
+<tr><td>Thiên phú</td><td>2 thiên phú mỗi ninja, chọn dùng</td><td>Từ 100 đến 500 hồn và 10 đến 50 triệu vàng mỗi cấp (vài ninja tốn hồn hơn)</td><td>5 lần nâng</td></tr>
+<tr><td>Vĩ Thú</td><td>Chỉ số cho từng ninja, sau cùng là Thập Vĩ</td><td>Hồn để mở, thuật hoặc xương để cho ăn</td><td>9 con cấp 10</td></tr>
+<tr><td>Cấp ninja</td><td>Chỉ số tăng theo cấp</td><td>Sách EXP</td><td>Bằng cấp đội</td></tr>
+<tr><td>Kỹ năng</td><td>Sát thương, hiệu ứng</td><td>Vàng, điểm kỹ năng (1 điểm mỗi phút)</td><td>80 / 80 / 60 / 40 / 40</td></tr></table></div>
+<h3>Tăng bậc tốn bao nhiêu hồn</h3>
+<div class="t"><table><tr><th>Từ bậc</th><th>Hồn</th><th>Kèm theo</th></tr>
+<tr><td>1 → 10</td><td class="n">0</td><td>Chỉ cần học đủ 6 thuật. Kỹ năng 2, 3, 4 mở ở bậc 2, 4, 7</td></tr>
+<tr><td>10 → 11</td><td class="n">100</td><td>Lên Lục Đạo</td></tr>
+<tr><td>11 → 12</td><td class="n">200</td><td>Thức tỉnh: xong chuỗi nhiệm vụ thức tỉnh và có huy hiệu. Mở kỹ năng 5</td></tr>
+<tr><td>12 → 13</td><td class="n">300</td><td>Kỹ năng 1 lên đời</td></tr>
+<tr><td>13 → 14</td><td class="n">400</td><td>1 bộ huy hiệu, kỹ năng 2 lên đời</td></tr>
+<tr><td>14 → 15</td><td class="n">500</td><td>1 bộ huy hiệu, kỹ năng 3 lên đời</td></tr>
+<tr><td>15 → 16</td><td class="n">600</td><td>1 bộ huy hiệu, kỹ năng 4 lên đời</td></tr>
+<tr><td>16 → 17</td><td class="n">800</td><td>2 bộ huy hiệu, kỹ năng 5 lên đời</td></tr></table></div>
+<p>Có đủ thuật trong túi, hoặc đủ mảnh để ghép, thì khi bấm Tăng bậc game tự mặc giúp.</p>
+<h3 id="thapvi">Vĩ Thú và Thập Vĩ</h3>
+<p>Nuôi lần lượt từ Nhất Vĩ; con trước đạt cấp 10 mới mở được con sau. Đủ 9 con cấp 10, cho Cửu Vĩ ăn 200 hồn của chính ninja (500.000 vàng mỗi hồn, tổng 100 triệu) thì nó hoá Thập Vĩ.</p>
+<figure class="shot"><div class="pic"><img src="img/thapvi.webp" width="948" height="548" alt="Màn nuôi Thập Vĩ" loading="lazy"><b style="left:4%;top:5%">1</b><b style="left:32%;top:25%">2</b><b style="left:34%;top:70%">3</b><b style="left:88%;top:86%">4</b></div><figcaption>Màn Thập Vĩ.</figcaption><ol class="leg"><li>Bấm avatar để đổi ninja</li><li>Hàng sao: tối đa 16 sao, mỗi sao cộng 5% toàn chỉ số</li><li>16 loại nhãn thuật. Dùng đủ 5 lần một loại là được 1 sao, không cần theo thứ tự</li><li>Cho ăn: mỗi lần 100 triệu vàng</li></ol></figure>
+<div class="note"><b>Tính trước khi hoá:</b> hoá xong mất chỉ số Cửu Vĩ, được 0 sao. Mỗi sao cần 5 lần dùng, tức 500 triệu vàng. Với ninja bậc 17, Bát Môn cấp 200, phải khoảng 2 sao mới bù đủ phần công đã mất. Vậy nên để dành khoảng 1,1 tỷ vàng rồi hãy hoá, và làm cho một ninja chủ lực trước. Mỗi nick được tặng sẵn 500 cái mỗi loại nhãn thuật <img class="i" src="img/i_nt01.webp" width="72" height="72" alt=""><img class="i" src="img/i_nt05.webp" width="72" height="72" alt=""><img class="i" src="img/i_nt12.webp" width="72" height="72" alt=""> nên thứ thiếu là vàng, không phải nhãn thuật.</div>
+<h3>Lỡ nâng nhầm: reset ninja</h3>
+<p>Trang ninja có mục Reset, phải gõ đúng tên ninja để xác nhận. Bạn nhận lại 80% hồn, Bí đỏ và vàng kỹ năng; 100% thuật và nhãn thuật; ngọc, bí kíp, nhẫn cụ về túi. Không hoàn sách EXP, KC, vàng Bát Môn và đồ vĩ thú đã ăn.</p>
+</section>
+
+<section id="pve"><h2>6. Đánh máy (PvE)</h2>
+<h3>Cốt Truyện</h3>
+<div class="t"><table><tr><th>Độ khó</th><th>Thể lực</th><th>Lượt mỗi ải mỗi ngày</th><th>Điều kiện</th></tr>
+<tr><td>Thường</td><td class="n">6 đến 12</td><td>50</td><td>Qua ải trước</td></tr><tr><td>Tinh anh</td><td class="n">10 đến 15</td><td>10</td><td>Đã qua ải đó ở Thường</td></tr><tr><td>Anh hùng</td><td class="n">14 đến 30</td><td>5</td><td>Đã qua ở Tinh anh</td></tr><tr><td>Ác mộng</td><td class="n">120</td><td>1</td><td>Đã qua ở Anh hùng, đội cấp 90 trở lên</td></tr></table></div>
+<h3>Tranh Bá</h3>
+<div class="g"><div class="c"><img src="img/tb1.webp" width="130" height="130" alt=""><h4>Dễ</h4><p>Làm quen luật.</p></div><div class="c"><img src="img/tb2.webp" width="130" height="135" alt=""><h4>Thường</h4><p>Mở khi đã qua Dễ.</p></div><div class="c"><img src="img/tb3.webp" width="130" height="123" alt=""><h4>Khó, rồi Siêu Khó</h4><p>Mục tiêu của bạn: qua Khó để mở Siêu Khó.</p></div></div>
+<ul><li>15 ải nối tiếp. Máu và nộ giữ nguyên giữa các ải, ninja chết là nghỉ hết lượt. Chia ninja ra nhiều đội, đừng dùng mãi một đội.</li><li>Mỗi ngày chơi lại 1 lần, không tốn thể lực.</li><li>Siêu Khó, VIP 10 đến 12: cả lượt được 30 triệu vàng, 30.000 KC, 6 chìa vàng, 6 chìa sắt, 3.000 xu Tranh Bá.</li><li>Qua đủ 15 ải nhanh nhất trong ngày: hạng 1, 2, 3 thêm 10, 7, 5 chìa vàng.</li></ul>
+<h3>Ải theo thứ</h3>
+<p>Ba ngày đầu mở server, mọi ải mở hết. Từ ngày thứ tư, ải mở theo lịch dưới đây. Chủ nhật mở tất cả.</p>
+<div class="g">
+<div class="c"><img src="img/tl1.webp" width="174" height="137" alt=""><h4>Thác Chân Thật: T2, T5, CN</h4><p>Địch miễn sát thương vật lý. Mang ninja Chakra.</p></div>
+<div class="c"><img src="img/tl2.webp" width="180" height="139" alt=""><h4>Điện Cóc Thần: T3, T6, CN</h4><p>Địch miễn sát thương Chakra. Mang ninja vật lý.</p></div>
+<div class="c"><img src="img/tl3.webp" width="138" height="191" alt=""><h4>Con Đường Nữ Ninja: T4, T7, CN</h4><p>Dành cho ninja nữ. Nuôi sẵn vài ninja nữ.</p></div>
+<div class="c"><img src="img/tl4.webp" width="182" height="169" alt=""><h4>Làng Mưa: T2, T4, T6, CN</h4><p>Ở nhà Săn Bắt. 3 lượt mỗi ngày (VIP 4 trở lên).</p></div>
+<div class="c"><img src="img/tl5.webp" width="172" height="175" alt=""><h4>Rừng Săn Bắt: T3, T5, T7, CN</h4><p>Ở nhà Săn Bắt. 3 lượt mỗi ngày (VIP 4 trở lên).</p></div></div>
+<p>Thí Luyện có 5 lượt mỗi ngày cho mỗi loại, tốn 6 thể lực một lượt.</p>
+<h3>Chinh Phục Vĩ Thú</h3>
+<div class="t"><table><tr><th>Ngày</th><th>Vĩ thú</th><th>Mẹo</th></tr>
+<tr><td>T2, T5, CN</td><td>Nhất, Tứ, Lục, Cửu Vĩ</td><td>Nhất và Lục Vĩ không sợ vật lý: dùng Chakra</td></tr>
+<tr><td>T3, T6, CN</td><td>Nhị, Thất Vĩ</td><td>Không sợ Chakra: dùng vật lý</td></tr>
+<tr><td>T4, T7, CN</td><td>Tam, Bát Vĩ</td><td>Tam Vĩ giáp dày, cần ninja đánh nhanh và mạnh</td></tr>
+<tr><td>T3, T5, T7, CN</td><td>Ngũ Vĩ</td><td></td></tr></table></div>
+<p>Mỗi con 2 lượt mỗi ngày, 10 thể lực một lượt.</p>
+<h3>Cứ Điểm</h3>
+<div class="g"><div class="c"><img src="img/m1.webp" width="216" height="182" alt=""><h4>Thôn làng</h4><p>Vàng, KC, Kẹo.</p></div><div class="c"><img src="img/m2.webp" width="216" height="182" alt=""><h4>Cảng biển</h4><p>Sách Động Lực, KC, Kẹo.</p></div><div class="c"><img src="img/m3.webp" width="216" height="182" alt=""><h4>Khu rừng</h4><p>Xương Thú Nhỏ, KC, Kẹo.</p></div></div>
+<ul><li>Giữ mỏ 4 giờ là đầy, 2 giờ đầu không ai cướp được.</li><li>VIP 10: giữ cùng lúc 3 mỏ, chiếm 9 lần và cướp 12 lần mỗi ngày.</li><li>Ninja đang giữ mỏ thì không giữ được mỏ khác, nên để ninja phụ đi giữ.</li></ul>
+<h3>Nhiệm Vụ Ninja</h3>
+<p>Nhiệm vụ có 5 bậc: D, C, B, A, S. Mỗi nhiệm vụ 8 thể lực, cho nhiều EXP đội. Bậc A và S cho 2 đến 8 mảnh thuật bậc 12 đến 14, nên làm mới để săn hai bậc này. Một số nhiệm vụ bắt buộc có đúng ninja được yêu cầu.</p>
+<h3>Các tháp</h3>
+<div class="t"><table><tr><th>Tháp</th><th>Luật chính</th></tr>
+<tr><td>Thất Lạc</td><td>35 tầng, làm lại từ đầu vào 0 giờ thứ Hai. Thứ Hai mở 5 tầng, mỗi ngày thêm 5. Máu và nộ không hồi giữa các trận. Mỗi tầng 4 rương: rương đầu miễn phí, các rương sau 1.000 KC. Cho mảnh thuật bậc cao.</td></tr>
+<tr><td>Vô Cực</td><td>Càng leo càng khó, thua đánh lại được ngay. Từng tầng giới hạn loại ninja: mọi ninja, Konoha, làng khác, Akatsuki và tổ chức khác.</td></tr>
+<tr><td>4 tháp mở rộng</td><td>Cần đội cấp 70, mỗi tháp 250 tầng: ninja thường, ưu tú, cao cấp, và tháp chỉ dành cho ninja nữ.</td></tr></table></div>
+<figure class="shot"><div class="pic"><img src="img/leothap.webp" width="970" height="576" alt="Hộp Tự leo tháp" loading="lazy"><b style="left:82%;top:13%">1</b><b style="left:12.5%;top:84%">2</b><b style="left:33%;top:84%">3</b><b style="left:78%;top:86%">4</b></div><figcaption>Tự leo tháp ở Vô Cực: xếp đội một lần rồi để máy leo.</figcaption><ol class="leg"><li>Đổi: xếp đội cho từng loại tầng</li><li>Tốc độ ×3</li><li>Tự dùng chiêu</li><li>Bắt đầu</li></ol></figure>
+<h3>Học Viện Ninja</h3>
+<p>Có 3 thẻ: Huấn luyện (tốn vàng để học ra bí kíp, học từ giáo trình thấp lên cao), Khảm Bí Kíp và Ghép Bí Kíp. Giáo trình cao cấp phải đánh một trận; VIP 3 trở lên bỏ qua được.</p>
+</section>
+
+<section id="boss"><h2>7. Boss và Raid</h2>
+<h3>Raid Boss (đi từ 1 đến 5 người)</h3>
+<ol class="step"><li><strong>Mở Raid, tạo hoặc vào phòng</strong>Mỗi người tốn 1 chìa sắt mỗi trận. Chơi một mình thì có 1 đồng đội máy.</li><li><strong>Mỗi người chọn 1 ninja</strong>Chọn ninja mạnh nhất.</li><li><strong>Chủ phòng bấm Bắt đầu, hoặc AUTO RAID</strong>AUTO RAID tự đánh liên tục tới khi thua hoặc có người hết chìa.</li></ol>
+<div class="t"><table><tr><th>Bậc</th><th>Boss đi cùng Kaguya</th><th>Máu Kaguya</th><th>Thưởng mỗi người</th></tr>
+<tr><td>1. Dễ</td><td>Nhất Vĩ</td><td class="n">5 triệu</td><td>10 Bí đỏ</td></tr><tr><td>2. Thường</td><td>Nhị Vĩ</td><td class="n">10 triệu</td><td>20 Bí đỏ</td></tr><tr><td>3. Khó</td><td>Tam Vĩ (mỗi đòn chỉ mất 1 máu)</td><td class="n">20 triệu</td><td>30 Bí đỏ</td></tr><tr><td>4. Ác Mộng</td><td>Tứ Vĩ</td><td class="n">35 triệu</td><td>40 Bí đỏ</td></tr><tr><td>5. Địa Ngục</td><td>Ngũ Vĩ</td><td class="n">45,5 triệu</td><td>10 Chìa vàng</td></tr><tr><td>6. Tu La</td><td>Lục Vĩ</td><td class="n">59 triệu</td><td>15 Chìa vàng</td></tr><tr><td>7. Diệt Thế</td><td>Thất Vĩ</td><td class="n">77 triệu</td><td>20 Chìa vàng</td></tr><tr><td>8. Tận Thế</td><td>Bát Vĩ</td><td class="n">100 triệu</td><td>20 Bí đỏ, 50% được 1 Vé Thập Vĩ</td></tr><tr><td>9. Thần Thoại</td><td>Cửu Vĩ</td><td class="n">130 triệu</td><td>40 Bí đỏ, chắc chắn 1 Vé Thập Vĩ</td></tr></table></div>
+<p>Bắt đầu từ bậc 1 rồi tăng dần. Bậc 7 lãi nhất nếu bạn cần chìa vàng.</p>
+<h3>World Boss: Thập Vĩ</h3>
+<figure class="shot"><div class="pic"><img src="img/boss.webp" width="960" height="580" alt="Màn World Boss Thập Vĩ" loading="lazy"><b style="left:20%;top:20%">1</b><b style="left:5%;top:83%">2</b><b style="left:69%;top:76%">3</b><b style="left:95%;top:84%">4</b></div><figcaption>Biểu tượng WORLD BOSS ở sảnh. Đội cấp 70 trở lên.</figcaption><ol class="leg"><li>Máu chung của cả server</li><li>Hạng, sát thương và số vé của bạn</li><li>Bảng xếp hạng</li><li>Đánh Boss: mỗi trận 1 Vé Thập Vĩ</li></ol></figure>
+<ul><li>Không giới hạn số trận, miễn còn vé. Xếp hạng theo tổng sát thương trong ngày.</li><li>Hạng 1 đến 10: 50 triệu vàng, 50.000 KC, 10 chìa vàng, 1.000 búp bê, 1.000 tem. Cứ thêm 10 hạng giảm 10%, tới hạng 100.</li><li>Người ra đòn cuối thêm 10 chìa sắt.</li><li>Có cơ hội rơi nhãn thuật: 10% ở hạng 1 đến 10, 5% tới hạng 50, 1% tới hạng 100.</li><li>Quà gửi thư lúc 0 giờ.</li></ul>
+<h3>Boss Guild và Boss liên server</h3>
+<p>Boss Guild: xem <a href="#bang">mục 9</a>. Boss liên server: 5 lượt mỗi ngày, mỗi ninja chỉ ra trận 1 lần trong ngày, chia bảng theo cấp đội.</p>
+</section>
+
+<section id="pvp"><h2>8. Đấu người (PvP)</h2>
+<p>Trận PvP tự đánh hoàn toàn, bạn chỉ quyết định đội hình. Thắng người hạng cao hơn thì đổi hạng cho nhau. Đánh xong một trận phải chờ 5 phút; mua thêm lượt bằng KC thì đánh liền không phải chờ.</p>
+<div class="t"><table><tr><th>Chế độ</th><th>Cấp</th><th>Luật</th><th>Chốt hạng</th></tr>
+<tr><td>Đấu Trường</td><td>10</td><td>1 đội 5 ninja, 5 lượt miễn phí</td><td>19:00, khoá tới 20:00</td></tr>
+<tr><td>Giới Hạn</td><td>10</td><td>Chỉ được dùng 30 ninja trong danh sách của ngày. Thưởng Táo</td><td>19:00, khoá tới 20:00</td></tr>
+<tr><td>Chân Lý</td><td>10</td><td>Mượn 30 ninja của server, mọi người mạnh như nhau, không tính trang bị</td><td>19:00</td></tr>
+<tr><td>Lôi Đài Kage</td><td>52</td><td>3 đội, thắng 2. Nhận thêm Xu Kage mỗi giờ theo hạng</td><td>20:00, khoá tới 21:00. Đóng 0 giờ đến 8 giờ</td></tr>
+<tr><td>Liên server</td><td>70</td><td>1v1 (được cấm ninja), 3v3, và 7 đội thắng 4. Tích điểm theo giờ</td><td></td></tr></table></div>
+<div class="g"><div class="c"><img src="img/mainbg_fight.webp" width="230" height="126" alt=""><h4>Đấu Trường, hạng 1</h4><p>50.000 KC, 100.000 vàng, 10 chìa vàng, 1.000 điểm.</p></div><div class="c"><img src="img/mainbg_shadow.webp" width="219" height="157" alt=""><h4>Lôi Đài Kage, hạng 1</h4><p>100 Bí đỏ, 1.000 KC, 200 Xu Kage.</p></div><div class="c"><img src="img/i_1043.webp" width="72" height="72" alt=""><h4>Chân Lý, hạng 1</h4><p>10.000 KC, 5 chìa vàng, 50 Bí đỏ, 100 kẹo, 1.000 huân chương. Có thưởng tới hạng 200.</p></div></div>
+<div class="note"><b>Mẹo cho người mới:</b> Chân Lý là chỗ công bằng nhất, vì ai cũng dùng chung ninja mượn. Danh sách đổi lúc 0 giờ, nhớ vào chọn lại đội mỗi ngày.</div>
+<h3>Luận Võ</h3><p>Giải đấu loại trực tiếp do quản trị viên mở, có lượt cấm và chọn ninja trước trận. Người xem dùng Xu Cược trong game để dự đoán kết quả.</p>
+</section>
+
+<section id="bang"><h2>9. Bang hội</h2>
+<p>Cần cấp 30. Xin vào một bang có sẵn, hoặc tự lập với 1.000 KC.</p>
+<h3>Việc mỗi ngày</h3>
+<ul><li><b>Sùng bái 1 lần:</b> miễn phí được 15 thể lực, tốn 3.000 vàng được 30, tốn 100 KC được 100.</li><li><b>Cử 1 ninja vào trại lính đánh thuê:</b> xong một nhiệm vụ ngày, lại có thu nhập.</li><li><b>Boss Guild:</b> Chủ Guild, Trưởng Lão, ANBU đánh 4 lượt, thành viên 2 lượt. Bang phải hạ được boss trong ngày thì mới có thưởng.</li></ul>
+<p>Thưởng Boss Guild hạng 1 đến 5: 10 triệu vàng, 10.000 KC, 5 chìa vàng, 2 chìa sắt, 100 kẹo. Cứ thêm 5 hạng giảm 10%.</p>
+<h3>Kỹ năng bang</h3>
+<p>Cộng cho mọi thành viên: máu, công, thủ (mỗi cấp 1%), chí mạng (0,5%), hút máu (0,25%). Mỗi kỹ năng tối đa 25 cấp. Quỹ và EXP bang đến từ điểm cống hiến khi đánh bang chiến.</p>
+<h3>Bang chiến (cấp 70)</h3>
+<ul class="time"><li><b>Trước 18:00</b><span>Chủ Guild hoặc Trưởng Lão báo danh. Cần ít nhất 10 thành viên và 5.000 tài nguyên bang. Mỗi thể lực thành viên tiêu cộng 1 tài nguyên.</span></li><li><b>18:00–19:00</b><span>Ghép cặp, xếp đội thủ.</span></li><li><b>19:00–21:00</b><span>Tấn công. Mỗi đối thủ có tối đa 5 sao, cướp 1 sao là trừ 20% lực chiến của họ.</span></li><li><b>21:00</b><span>Tổng kết. Bang thắng nhận quà gấp 3 qua thư.</span></li></ul>
+<p>Mỗi sao ở bang chiến thường cho 10 điểm cống hiến. Đủ 100 điểm đổi một trong ba: 1.000 đến 2.000 KC, 30 đến 50 kẹo, hoặc 400 đến 600 huân chương. Có thêm bang chiến liên server với 5 đội mỗi người.</p>
+</section>
+
+<section id="cat"><h2>10. Làng Cát</h2>
+<p>Vào từ cổng ở mép phải bản đồ. Ở đây có 6 hoạt động:</p>
+<div class="g">
+<div class="c"><img src="img/s_rank.webp" width="256" height="256" alt=""><h4>Đấu Rank</h4><p>5 lượt mỗi ngày, mua thêm 50 KC một lượt (tối đa 5). Thắng 25 RP, thua trừ 15, từ trận thắng liên tiếp thứ 3 thêm 5.</p></div>
+<div class="c"><img src="img/s_duels.webp" width="256" height="256" alt=""><h4>Tam Đấu</h4><p>10 ải, 3 cặp đấu, thắng 2 cặp là qua. Làm mới 1 lần mỗi ngày.</p></div>
+<div class="c"><img src="img/s_tower.webp" width="256" height="256" alt=""><h4>Tháp Phong Ảnh</h4><p>60 tầng. Leo càng cao, bổng lộc mỗi ngày càng nhiều.</p></div>
+<div class="c"><img src="img/s_shukaku.webp" width="256" height="256" alt=""><h4>Chinh Phục Shukaku</h4><p>Đánh Nhất Vĩ, tăng dần độ khó.</p></div>
+<div class="c"><img src="img/s_maze.webp" width="256" height="256" alt=""><h4>Mê Cung Khôi Lỗi</h4><p>Chọn đường, nhặt lõi cộng 20% công hoặc thủ cho chuyến đó.</p></div>
+<div class="c"><img src="img/s_caravan.webp" width="256" height="256" alt=""><h4>Hộ Tống Thương Đoàn</h4><p>Xe mất máu theo thời gian và khi ninja ngã. Đánh càng nhanh càng tốt.</p></div></div>
+<p>Mùa Đấu Rank dài 30 ngày. Sang mùa mới giữ lại 50% số RP vượt trên 1.000. Nhớ bấm Nhận quà mùa.</p>
+</section>
+
+<section id="doithuong"><h2>11. Sự kiện, shop, quà</h2>
+<h3>Đổi thưởng trong EVENTS</h3>
+<div class="t"><table><tr><th>Thẻ</th><th>Đưa</th><th>Nhận</th></tr>
+<tr><td>Key Exchange</td><td><img class="i" src="img/i_1043.webp" width="72" height="72" alt="">10 đến 15 chìa vàng</td><td>10 hồn ninja mạnh: Baryon Naruto, Kawaki (Karma), Isshiki, Hagoromo, Kaguya, Sage Hashirama...</td></tr>
+<tr><td>Pumpkin Exchange</td><td><img class="i" src="img/i_1014.webp" width="72" height="72" alt="">10 đến 15 Bí đỏ</td><td>10 hồn: 6P-Madara, Senju Hashirama, Shisui, 6P-Obito, Nagato...</td></tr>
+<tr><td>Candy Exchange</td><td><img class="i" src="img/i_1021.webp" width="72" height="72" alt="">10 đến 15 kẹo</td><td>10 hồn Yagura, Yamato, Chiyo...; 50 kẹo đổi 500 huân chương</td></tr>
+<tr><td>Medal Exchange</td><td><img class="i" src="img/i_1005.webp" width="72" height="72" alt="">500 huân chương</td><td>50 hồn Madara, Pain, Itachi, Hokage II...; 2.500 đổi 1 ngọc cấp 5</td></tr>
+<tr><td>Doll, Stamp</td><td><img class="i" src="img/i_1022.webp" width="72" height="72" alt=""><img class="i" src="img/i_1023.webp" width="72" height="72" alt="">50 đến 100 cái</td><td>50 hồn của các ninja thường</td></tr>
+<tr><td>Đổi Key Vàng</td><td><img class="i" src="img/i_1015.webp" width="72" height="72" alt="">100 táo</td><td>1 chìa vàng</td></tr></table></div>
+<h3>Quà miễn phí dễ quên</h3>
+<ul><li><b>Quà Online:</b> đủ 20, 40, 60, 80, 100, 120 phút mỗi ngày. Tổng 5 chìa vàng và 2 rương nhẫn cụ.</li><li><b>Điểm danh:</b> nhận theo số ngày bạn đã điểm danh trong tháng.</li><li><b>Đăng Nhập 7 Ngày:</b> trong EVENTS, từ thứ Hai đến Chủ nhật.</li><li><b>Cây Noel:</b> lần đầu có 100 lượt tưới, mỗi ngày thêm 50. Cây càng cao, quà càng xịn.</li><li><b>QUEST:</b> thành tựu, nhận KC một lần.</li><li><b>Giftcode:</b> bấm avatar, bánh răng Thiết lập, Nhập Giftcode. Mã do quản trị viên phát.</li></ul>
+<h3>Battle Pass: Hành Trình Nhẫn Giả</h3>
+<figure class="shot"><div class="pic"><img src="img/bpnv.webp" width="1060" height="612" alt="Trang nhiệm vụ ngày của Battle Pass" loading="lazy"></div><figcaption>Nhiệm vụ ngày của Battle Pass, làm mới lúc 0 giờ.</figcaption></figure>
+<figure class="shot"><div class="pic"><img src="img/bp.webp" width="1060" height="612" alt="Trang phần thưởng Battle Pass" loading="lazy"><b style="left:3.5%;top:49%">1</b><b style="left:31%;top:48%">2</b><b style="left:31%;top:75%">3</b><b style="left:97%;top:89%">4</b></div><figcaption>Trang phần thưởng. Số lượng quà trong ảnh có thể khác bản hiện tại.</figcaption><ol class="leg"><li>Cấp hiện tại, cần 290 EXP mỗi cấp</li><li>Hàng Miễn phí</li><li>Hàng Cao cấp: quà gấp 5, phải mua</li><li>Nhận tất cả</li></ol></figure>
+<p>5 nhiệm vụ ngày cho 580 EXP, tức 2 cấp mỗi ngày. Chăm 15 ngày là đủ 30 cấp. Riêng hàng Miễn phí cho tổng cộng 50 chìa vàng, 9 chìa sắt, 3.600 thể lực, 1.000 kẹo, 10.000 KC. Mỗi tháng là một mùa; quà chưa nhận sẽ mất khi sang tháng mới.</p>
+<h3>Cửa hàng</h3>
+<p>Mỗi chế độ có tiền và shop riêng: điểm Đấu Trường, xu Tranh Bá, Xu Kage, điểm liên server. Shop Kage đáng ghé vì bán Bí đỏ và các loại chìa. Đa số shop đổi hàng lúc 21:00; Shop Ninja đổi lúc 9:00, 12:00, 18:00, 21:00.</p>
+</section>
+
+<section id="ngay"><h2>12. Lịch mỗi ngày</h2>
+<ul class="time"><li><b>0:00</b><span>Làm mới lượt đánh, nhiệm vụ ngày. World Boss và Boss Guild mới. Thư thưởng boss.</span></li><li><b>12:00–14:00</b><span>Vào DAILY nhận 120 thể lực.</span></li><li><b>Trước 18:00</b><span>Bang báo danh bang chiến.</span></li><li><b>18:00–20:00</b><span>Nhận 60 thể lực.</span></li><li><b>Trước 19:00</b><span>Đánh hết lượt Đấu Trường, Giới Hạn, Chân Lý.</span></li><li><b>19:00–21:00</b><span>Đánh bang chiến.</span></li><li><b>Trước 20:00</b><span>Đánh hết lượt Lôi Đài Kage.</span></li><li><b>21:00–24:00</b><span>Nhận 60 thể lực. Shop đổi hàng.</span></li><li><b>23:00</b><span>Sự kiện và vòng quay tính sang ngày mới. Nhận quà sự kiện trước giờ này.</span></li></ul>
+<h3>Danh sách việc hôm nay</h3>
+<p>Đánh dấu việc đã xong. Danh sách tự xoá dấu khi sang ngày mới.</p>
+<div id="today"><div id="open"></div><h4>Việc cần làm</h4><div id="list"></div></div>
+<p>Nhiệm vụ trong DAILY cho 500 KC mỗi việc, làm hết được 7.300 KC mỗi ngày.</p>
+</section>
+
+<section id="hoi"><h2>13. Hỏi nhanh</h2>
+<details><summary>Hết vàng thì làm gì?</summary><p>Đánh Tranh Bá cao nhất có thể, mua vàng bằng KC (VIP 10 được 80 lần mỗi ngày), góp mặt ở World Boss và Boss Guild. Tạm ngừng thiên phú và nhãn thuật vì đó là hai chỗ ngốn vàng nhất.</p></details>
+<details><summary>Vì sao ninja không lên cấp được nữa?</summary><p>Cấp ninja không vượt cấp đội. Hãy tăng cấp đội bằng Cốt Truyện và Nhiệm Vụ Ninja.</p></details>
+<details><summary>Vì sao không tăng bậc được?</summary><p>Kiểm tra: đủ 6 thuật (hoặc mảnh) chưa, đủ hồn của đúng ninja đó chưa, ninja đủ cấp học thuật chưa. Từ bậc 11 lên 12 phải xong nhiệm vụ thức tỉnh. Bậc 17 là trần hiện tại.</p></details>
+<details><summary>Ải tôi cần hôm nay không mở?</summary><p>Thí Luyện, Săn Bắt, Chinh Phục mở theo thứ. Xem lịch ở <a href="#pve">mục 6</a>. Chủ nhật mở hết.</p></details>
+<details><summary>Chìa vàng nên đổi gì?</summary><p>Nick mới đã có 9.999 hồn mỗi ninja, nên chưa cần đổi ngay. Hãy để dành cho ninja chủ lực khi thiếu hồn, hoặc khi server có ninja mới.</p></details>
+<details><summary>Tôi thua mãi ở Đấu Trường?</summary><p>So lại bậc, Bát Môn, nhẫn cụ, bí kíp, ngọc của 5 ninja chính trước; thiếu một mục là chênh lệch rất lớn. Sau đó thử đổi hệ để khắc đối thủ. Trong lúc chờ mạnh lên, chơi Chân Lý.</p></details>
+<details><summary>Không thấy biểu tượng World Boss hay Cây Noel?</summary><p>Bấm bông tuyết cạnh hàng biểu tượng ở sảnh để mở lại.</p></details>
+<details><summary>Có phải nạp tiền không?</summary><p>Không. Mọi tài khoản tối thiểu VIP 10 và có sẵn rất nhiều đồ. Các gói nạp và Battle Pass Cao cấp chỉ cho thêm quà.</p></details>
+<h3>Từ hay gặp</h3>
+<div class="t"><table><tr><td>KC</td><td>Kim cương</td></tr><tr><td>Hồn</td><td>Mảnh linh hồn riêng của từng ninja, dùng để mở và nâng ninja đó</td></tr><tr><td>Bậc</td><td>Phẩm chất ninja, từ 1 đến 17</td></tr><tr><td>Nộ</td><td>Thanh năng lượng, đầy thì tung được chiêu lớn</td></tr><tr><td>Vật lý, Chakra</td><td>Hai loại sát thương, có hai loại thủ tương ứng</td></tr><tr><td>PvE, PvP</td><td>Đánh với máy, đánh với người</td></tr><tr><td>LSV</td><td>Liên server</td></tr><tr><td>RP</td><td>Điểm Đấu Rank ở Làng Cát</td></tr></table></div>
+</section></main></div>
+<footer><div class="site footer-row"><div><div class="footer-brand">SHINOBI<span>GENESIS</span></div><small>ShinobiGenesis là tên website/cộng đồng do người vận hành lựa chọn. Naruto và các nhân vật, hình ảnh, nhãn hiệu liên quan thuộc về chủ sở hữu bản quyền tương ứng. Website không tuyên bố là trang chính thức.</small></div><div class="footer-links"><a href="https://discord.gg/S77u3GGC8u" target="_blank" rel="noopener">DISCORD CỘNG ĐỒNG</a><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">LÊN ĐẦU TRANG ↑</a></div></div></footer>
+<script>
+(function(){
+var vn=new Date(Date.now()+7*36e5),day=vn.toISOString().slice(0,10),w=vn.getUTCDay()||7;
+var names=['','Thứ Hai','Thứ Ba','Thứ Tư','Thứ Năm','Thứ Sáu','Thứ Bảy','Chủ nhật'];
+var open=[['Thác Chân Thật',[1,4,7]],['Điện Cóc Thần',[2,5,7]],['Con Đường Nữ Ninja',[3,6,7]],['Làng Mưa',[1,3,5,7]],['Rừng Săn Bắt',[2,4,6,7]],['Nhất, Tứ, Lục, Cửu Vĩ',[1,4,7]],['Nhị, Thất Vĩ',[2,5,7]],['Tam, Bát Vĩ',[3,6,7]],['Ngũ Vĩ',[2,4,6,7]]].filter(function(x){return x[1].indexOf(w)>=0}).map(function(x){return x[0]});
+document.getElementById('open').innerHTML='<h4>'+names[w]+' mở: </h4>'+open.join(' · ');
+var jobs=['Điểm danh, đọc thư','Mua vàng 1 lần','Tranh Bá: đi hết 15 ải','Đấu Trường: 5 lượt (trước 19:00)','Giới Hạn và Chân Lý: 5 lượt mỗi loại (trước 19:00)','Lôi Đài Kage: 5 lượt (trước 20:00)','Ải: 7 thường, 3 tinh anh, 1 anh hùng','Thí Luyện 2 lượt, Săn Bắt 2 lượt','Chinh Phục Vĩ Thú 1 lượt','Tháp Vô Cực 1 lượt, Tháp Thất Lạc các tầng mới','Chiếm 2 cứ điểm','Sùng bái, cử lính đánh thuê, Boss Guild','Raid hết chìa sắt, World Boss hết vé','Nâng kỹ năng hoặc thiên phú 3 lần','Cho vĩ thú ăn 1 lần, mua 5 bí kíp','Làng Cát: 5 lượt Đấu Rank','Nhận Quà Online (đủ 120 phút)','Nhận hết quà DAILY, EVENTS (trước 23:00), Battle Pass'];
+var K='sg_guide',s={};try{s=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
+if(s.day!==day)s={day:day,done:[]};
+var L=document.getElementById('list');
+jobs.forEach(function(t,i){var l=document.createElement('label'),c=document.createElement('input'),p=document.createElement('span');c.type='checkbox';c.checked=s.done.indexOf(i)>=0;p.textContent=t;
+c.onchange=function(){s.done=s.done.filter(function(x){return x!==i});if(c.checked)s.done.push(i);try{localStorage.setItem(K,JSON.stringify(s))}catch(e){}};l.append(c,p);L.append(l)});
+var A=[].slice.call(document.querySelectorAll('.toc a')),ob=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)A.forEach(function(a){a.classList.toggle('on',a.hash==='#'+e.target.id)})})},{rootMargin:'-20% 0px -70% 0px'});
+document.querySelectorAll('section').forEach(function(x){ob.observe(x)});
+})();
+</script></body></html>

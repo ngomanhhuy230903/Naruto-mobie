@@ -6,11 +6,12 @@ SHINOBIGENESIS WEBSITE
 3. Commit/push để Cloudflare tự deploy.
 
 Các link đã được gắn:
-- Web game: https://narutomobie.shares.zrok.io/play
-- Android APK: https://gofile.io/d/2bVipv7Z
-- PC: https://gofile.io/d/TlExzhMw
-- iOS IPA: https://gofile.io/d/mRQTLyt6
+- Web game: https://shinobigenesis.dpdns.org/
+- Android APK: https://gofile.io/d/6yiU6Zwb
+- PC: https://gofile.io/d/fMeNYpLV
+- iOS IPA: https://gofile.io/d/qh2ssrsU
 - Giftcode: /giftcode/
+- Hướng dẫn chơi: /huong-dan/
 - Discord: https://discord.gg/S77u3GGC8u
 - Mua chứng chỉ iOS: https://muacert.com
 - Video hướng dẫn cài IPA ký ESign (iOS): https://www.youtube.com/watch?v=uooIUc80xGg&feature=youtu.be
