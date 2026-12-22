@@ -11,6 +11,9 @@ Các link đã được gắn:
 - PC: https://gofile.io/d/TlExzhMw
 - iOS IPA: https://gofile.io/d/mRQTLyt6
 - Giftcode: /giftcode/
+- Discord: https://discord.gg/S77u3GGC8u
+- Mua chứng chỉ iOS: https://muacert.com
+- Video hướng dẫn cài IPA ký ESign (iOS): https://www.youtube.com/watch?v=uooIUc80xGg&feature=youtu.be
 
 Lưu ý:
 - Ảnh nền hero và nhân vật chibi đã được lưu local trong thư mục art/ (hero-bg.jpg + các file *-chibi*.png).
