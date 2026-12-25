@@ -91,7 +91,7 @@ footer{padding:32px 0;background:#090a0e;border-top:1px solid var(--line);color:
 
 <section class="sec"><div class="site"><h2>Cách đọc hồ sơ</h2>
 <div class="how">
-<div><h3>Hồn và bậc</h3><p>Có <b>10 hồn</b> của ai thì gọi được người đó. Sau đó hồn cùng tên dùng để lên bậc, nên một tướng chính cần rất nhiều hồn. Bậc 1 đến 10 không tốn hồn.</p></div>
+<div><h3>Hồn và cấp bậc</h3><p>Có <b>10 hồn</b> của ai thì gọi được người đó. Từ Hạ Nhẫn lên tới Kage +3 không tốn thêm hồn nào. Qua Lục Đạo trở đi mới bắt đầu ngốn hồn, nên hãy chọn người mà nuôi. Xem <a href="../#bac">bậc nào đáng dừng</a>.</p></div>
 <div><h3>Chiêu nộ và lượt</h3><p>Đánh và bị đánh thì tích nộ, đủ 100 là tung chiêu nộ. Các chiêu khác tự ra: “hồi 5 lượt” nghĩa là cứ 5 lần ra tay lại dùng một lần. “Mở trận” là dùng ngay khi vào trận.</p></div>
 <div><h3>Hai loại công</h3><p><b>Vật lý</b> bị chặn bởi thủ vật lý, <b>Chakra</b> bị chặn bởi thủ Chakra. “100% công + 1.500” là lấy công của tướng cộng thêm 1.500. Số trong hồ sơ tính khi chiêu đã nâng tối đa.</p></div>
 <div><h3>Hệ khắc nhau</h3><div class="els" id="els"></div><p style="margin-top:8px">Hoả khắc Phong khắc Lôi khắc Thổ khắc Thuỷ khắc Hoả. Đánh trúng hệ mình khắc thêm 15% sát thương. Thể đứng ngoài vòng.</p></div>
@@ -99,7 +99,7 @@ footer{padding:32px 0;background:#090a0e;border-top:1px solid var(--line);color:
 
 <section class="sec" id="hang"><div class="site"><h2>Bảng xếp hạng</h2>
 <p id="rknote"></p>
-<div class="seg" role="group" aria-label="Chọn giai đoạn"><button type="button" data-t="17" aria-pressed="true">Đủ đồ (bậc 17)</button><button type="button" data-t="10" aria-pressed="false">Mới chơi (bậc 10)</button></div>
+<div class="seg" role="group" aria-label="Chọn giai đoạn"><button type="button" data-t="17" aria-pressed="true">Nuôi tới đỉnh (Vượt Qua +3)</button><button type="button" data-t="10" aria-pressed="false">Mới chơi (Kage +3)</button></div>
 <div id="tiers"></div></div></section>
 
 <section class="sec" id="danh-sach" style="padding-bottom:0"><div class="site"><h2>Toàn bộ nhẫn giả</h2></div>
@@ -109,7 +109,7 @@ footer{padding:32px 0;background:#090a0e;border-top:1px solid var(--line);color:
 <select id="f-e" aria-label="Hệ"><option value="">Mọi hệ</option></select>
 <select id="f-c" aria-label="Đổi bằng"><option value="">Đổi bằng gì cũng được</option></select>
 <select id="f-r" aria-label="Vai trò"><option value="">Mọi vai trò</option></select>
-<select id="f-s" aria-label="Sắp xếp"><option value="17">Mạnh nhất khi đủ đồ</option><option value="10">Mạnh nhất lúc mới chơi</option><option value="c">Dễ đổi trước</option><option value="n">Tên A đến Z</option></select>
+<select id="f-s" aria-label="Sắp xếp"><option value="17">Mạnh nhất khi nuôi tới đỉnh</option><option value="10">Mạnh nhất lúc mới chơi</option><option value="c">Dễ đổi trước</option><option value="n">Tên A đến Z</option></select>
 </div></div>
 <div class="site"><p id="cnt" aria-live="polite"></p><div class="grid" id="grid"></div></div></section>
 </main>
@@ -151,21 +151,22 @@ function list(){var q=plain($('q').value.trim()),H=$('f-h').value,E=$('f-e').val
  $('grid').innerHTML=L.map(function(h){return '<button type="button" class="cd e'+h.e+'" data-id="'+h.id+'">'+hd(h)+'<span><strong>'+esc(h.n)+'</strong><small>'+ROW[h.h]+', hệ '+EL[h.e]+'</small><small>'+h.v.join(', ')+'</small><small class="cost">'+(h.c[0]==='vq'?'':'10 hồn = ')+price(h)+'</small></span>'+st(h[S==='10'?'r10':'r17'][0])+'</button>'}).join('');cur=L}
 var cur=D;
 ['q','f-h','f-e','f-c','f-r','f-s'].forEach(function(i){$(i).addEventListener('input',list)});
-function jutsu(s,i,tf){return '<li'+(s[2].indexOf('Chiêu nộ')===0?' class="ul"':'')+'><span class="sk" style="--x:'+s[1]%20+';--y:'+Math.floor(s[1]/20)+'"></span><div><strong>'+esc(s[0])+'</strong><em>'+s[2]+'</em><p><b>'+s[3]+':</b> '+esc(s[4])+'.</p>'+(s[5]?'<p class="up"><b>Lên bậc '+(13+i)+':</b> '+esc(s[5])+'.</p>':'')+(!tf&&i?'<p class="up">Mở ở bậc '+[1,2,4,7,12][i]+'.</p>':'')+'</div></li>'}
+var UP=['Thức Tỉnh +1','Thức Tỉnh +2','Vượt Qua +1','Vượt Qua +2','Vượt Qua +3'],OP=['Hạ Nhẫn','Trung Nhẫn','Jounin','Kage','Lục Đạo +1'];
+function jutsu(s,i,tf){return '<li'+(s[2].indexOf('Chiêu nộ')===0?' class="ul"':'')+'><span class="sk" style="--x:'+s[1]%20+';--y:'+Math.floor(s[1]/20)+'"></span><div><strong>'+esc(s[0])+'</strong><em>'+s[2]+'</em><p><b>'+s[3]+':</b> '+esc(s[4])+'.</p>'+(s[5]?'<p class="up"><b>Lên '+UP[i]+':</b> '+esc(s[5])+'.</p>':'')+(!tf&&i?'<p class="up">Mở khi lên '+OP[i]+'.</p>':'')+'</div></li>'}
 function open(id){var h=by[id];if(!h)return;var c=CO[h.c[0]],mx=M.max;
- var need=[['Gọi về',10],['Mở đủ 9 Vĩ Thú (bắt buộc để qua bậc 10)',900],['Lên bậc 12, thức tỉnh',300],['Lên bậc 17, trần hiện tại',2600]],kc={vq:1,sg:1,kk:1}[h.c[0]];
+ var need=[['Gọi về đội, nuôi miễn phí tới Kage +3',10],['Mở đủ 9 Vĩ Thú (thiếu là kẹt ở Kage +3)',900],['Lên Lục Đạo +1, có chiêu 5',300],['Lên Vượt Qua +1',1200],['Lên Vượt Qua +3, cao nhất hiện nay',1400]],kc={vq:1,sg:1,kk:1}[h.c[0]];
  var cost=function(n){return kc?'khoảng '+nf(Math.round(n/10*M.spin/1000)*1000||3600)+' KC':nf(n/10*h.c[1])+' '+c[0].toLowerCase()};
  $('sc').innerHTML='<div class="nav2"><button type="button" data-go="-1">← Trước</button><button type="button" data-go="1">Sau →</button><button type="button" id="x">Đóng ✕</button></div>'
  +'<div class="who">'+hd(h)+'<div><h2 id="dn">'+esc(h.n)+'</h2><div class="tag"><span><img src="../img/e'+h.e+'.webp" alt="">Hệ '+EL[h.e]+'</span><span>'+ROW[h.h]+'</span><span>'+h.v.join(' · ')+'</span></div>'+(h.i?'<p>'+esc(h.i)+'</p>':'')+'</div>'
  +'<div class="seals"><div>'+st(h.r10[0])+'<br>Mới chơi<small>hạng '+h.r10[1]+'/107</small></div><div>'+st(h.r17[0])+'<br>Đủ đồ<small>hạng '+h.r17[1]+'/107</small></div></div></div>'
  +'<h3>Đánh giá</h3><div class="pm"><div class="g"><b>Mạnh</b>'+esc(h.p[0])+'</div><div class="b"><b>Yếu</b>'+esc(h.p[1])+'</div></div><p class="use">'+esc(h.p[2])+'</p>'
- +'<p style="margin-top:12px">Thay một tướng trung bình bằng '+esc(h.n)+' thì tỉ lệ thắng 5 đấu 5 từ 50% thành <b>'+h.r17[2]+'%</b> khi đủ đồ, <b>'+h.r10[2]+'%</b> lúc mới chơi. Đấu tay đôi với cả làng ở bậc 17 thắng <b>'+h.d+'%</b> số trận. Đánh World Boss Thập Vĩ xếp <b>hạng '+h.wb+'/'+DATA.h.length+'</b>.</p>'
+ +'<p style="margin-top:12px">Thay một tướng trung bình bằng '+esc(h.n)+' thì tỉ lệ thắng 5 đấu 5 từ 50% thành <b>'+h.r17[2]+'%</b> khi đủ đồ, <b>'+h.r10[2]+'%</b> lúc mới chơi. Đấu tay đôi với cả làng ở Vượt Qua +3 thắng <b>'+h.d+'%</b> số trận. Đánh World Boss Thập Vĩ xếp <b>hạng '+h.wb+'/'+DATA.h.length+'</b>.</p>'
  +'<h3>Đổi bằng gì</h3><div class="price"><img src="'+c[1]+'" alt=""><div><b class="big">'+(h.c[0]==='vq'?'Vòng quay bằng kim cương':h.c[1]+' '+c[0]+' đổi 10 hồn')+'</b><p>'+(h.c[0]==='vq'?'Biểu tượng vòng quay ở sảnh, tab kim cương: 999 KC một lượt, khoảng 28% ra 10 hồn Kinshiki.':'EVENTS, thẻ <b>'+c[3]+'</b>. Đổi không giới hạn số lần.')+'</p></div></div>'
  +'<table class="tt"><tr><th>Mục tiêu</th><th>Hồn cộng dồn</th><th>Tương đương</th></tr>'+need.map(function(x,i){var t=need.slice(0,i+1).reduce(function(a,y){return a+y[1]},0);return '<tr><td>'+x[0]+'</td><td class="n">'+nf(t)+'</td><td class="n">'+cost(t)+'</td></tr>'}).join('')+'</table>'
  +(h.w.length?'<p style="margin:14px 0 4px"><b>Cách kiếm khác:</b></p><ul>'+h.w.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>':'')
  +'<h3>Chiêu thức</h3><ul class="jt">'+h.s.map(function(s,i){return jutsu(s,i)}).join('')+'</ul>'
  +(h.t.length?'<h3>Thiên phú, chọn một</h3><ul class="jt">'+h.t.map(function(s,i){return jutsu(s,0,1)}).join('')+'</ul><p style="margin-top:10px">'+h.tn+'</p>':'')
- +'<h3>Chỉ số bậc 17, cấp 100</h3><div class="bars">'+['Máu','Công vật lý','Công Chakra','Thủ vật lý','Thủ Chakra'].map(function(n,i){return '<span>'+n+'</span><i style="--v:'+Math.round(h.b[i]/mx[i]*100)+'%"></i><b>'+nf(h.b[i])+'</b>'}).join('')+'</div>'
+ +'<h3>Chỉ số ở Vượt Qua +3, cấp 100</h3><div class="bars">'+['Máu','Công vật lý','Công Chakra','Thủ vật lý','Thủ Chakra'].map(function(n,i){return '<span>'+n+'</span><i style="--v:'+Math.round(h.b[i]/mx[i]*100)+'%"></i><b>'+nf(h.b[i])+'</b>'}).join('')+'</div>'
  +(h.f.length?'<h3>Tình bạn</h3>'+h.f.map(function(f){return '<p style="margin:12px 0 8px"><b>'+esc(f[0])+'</b></p><div class="fr">'+f[1].map(function(i){return mini(by[i])}).join('')+'</div>'}).join(''):'');
  var d=$('dlg');if(!d.open)d.showModal();$('sc').scrollTop=0;document.documentElement.style.overflow='hidden';d.dataset.id=id}
 function route(){var id=+location.hash.slice(1);if(by[id])open(id);else if($('dlg').open)$('dlg').close()}
