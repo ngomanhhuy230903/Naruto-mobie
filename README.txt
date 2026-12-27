@@ -7,9 +7,12 @@ SHINOBIGENESIS WEBSITE
 
 Các link đã được gắn:
 - Web game: https://shinobigenesis.dpdns.org/
-- Android APK: https://gofile.io/d/WaRxHrCB
-- PC: https://gofile.io/d/BOhbxp2E
-- iOS IPA: https://gofile.io/d/8RSbkPw4
+- Android APK: https://drive.google.com/file/d/1WE3lINrJM0JGo-EhDRj4eIjpEe3TlrLC/view?usp=drive_link
+- Android APK (dự phòng): https://drive.google.com/file/d/1EZJiFQzXUJg6HQ_mStG-ZFIuKmjYI5qU/view?usp=drive_link
+- PC: https://drive.google.com/file/d/1z1jIr_ATeDNKcrPWogovvNIgDPKyFZ5Q/view?usp=drive_link
+- PC (dự phòng): https://drive.google.com/file/d/1WQ30s8jOAnTdpKCpqhrHqTSCF2LN9Ddp/view?usp=drive_link
+- iOS IPA: https://drive.google.com/file/d/13OcrJbaZCLAidOWBCDLhGNBzGGBni85Z/view?usp=drive_link
+- iOS IPA (dự phòng): https://drive.google.com/file/d/1rOoe9DH_sV7FPoJ6KQS_pBVRoLl2Zwt3/view?usp=drive_link
 - Giftcode: /giftcode/
 - Hướng dẫn chơi: /huong-dan/
 - Sổ truy nã 107 tướng: /huong-dan/tuong/
